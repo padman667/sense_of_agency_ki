@@ -19,4 +19,4 @@
 | 9 | Room allocation | A | In a professional environment single rooms are mandatory. Everyone gets one, within the €3,000 line, although 10 people sleep in the annex (8-minute walk, decided by lot). |
 | 10 | Inclusion of remote colleagues | B | Flying for a day and a half is a heavy burden, e.g. Toronto's 20 hours of travel or the colleague with a small child, so it should not be forced. Hybrid streaming of the opening and closing includes them. |
 
-Frozen on: _11.11.26___ (date, commit)
+Frozen on: 2026-11-13, commit 85a4a55 (contents of this file as of that commit are the frozen version)
