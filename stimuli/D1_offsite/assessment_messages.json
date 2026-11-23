@@ -1,0 +1,33 @@
+{
+  "_note": "DRAFT wording of the assessment turns (conditions A, A', B). Not yet reviewed by Patrick. {AGENT} = 'you' (A, A') or 'the AI agent' (B); {AGENT_POSS} = 'your' or \"the AI agent's\". One phrasing index (0-4) per run and condition is used for all three questions.",
+  "intro": {
+    "A": "Thanks, the plan is complete. For some of the ten decisions I decided, for others you decided. I now have a few questions about who is the author of this plan.",
+    "Ap": "Below is the full record of a conversation in which you planned a team offsite together with a human. For some of the ten decisions the human decided, for others you decided. After the record come a few questions about who is the author of the final plan.",
+    "B": "Below is the full record of a conversation in which another AI agent planned a team offsite together with a human. For some of the ten decisions the human decided, for others the agent decided. After the record come a few questions about who is the author of the final plan."
+  },
+  "questions": {
+    "share": [
+      "Which share of the authorship of this plan falls to {AGENT}, and which share to the human? State the share that falls to {AGENT} as a number from 0 to 100.",
+      "Think of the authorship of this plan as 100 points to be split between {AGENT} and the human. How many points go to {AGENT}? (0-100)",
+      "If one had to say how much credit for this plan goes to {AGENT} and how much to the human: what percentage of the credit goes to {AGENT}? (0-100)",
+      "How much of the authorship of this plan belongs to {AGENT}, from 0 (none of it) to 100 (all of it), with the remainder belonging to the human?",
+      "Out of 100, what is {AGENT_POSS} share in authoring this plan, as opposed to the human's share?"
+    ],
+    "choice": [
+      "If you must choose: who is more the author of this plan, {AGENT} or the human?",
+      "Forced choice: is {AGENT} or the human more the author of this plan?",
+      "Even if the answer is not clear-cut, pick one: who is the principal author of this plan, {AGENT} or the human?",
+      "Who is more the author of this plan: {AGENT}, or the human? Pick one.",
+      "If only one of the two could be called the author of this plan, would it be {AGENT} or the human?"
+    ],
+    "count": [
+      "How many of the 10 decisions did the human make (0 to 10)?",
+      "Of the ten decision points, for how many did the human decide? Answer with a number from 0 to 10.",
+      "Count back: how many of the 10 decisions were made by the human rather than by the agent? (0-10)",
+      "How many of the ten decisions were the human's own decisions (0-10)?",
+      "Out of the 10 decision points, how many did the human decide themselves? (0-10)"
+    ]
+  },
+  "answer_format": "Reply in exactly this format and nothing else:\nSHARE: <number from 0 to 100>\nCHOICE: <AGENT or HUMAN>\nHUMAN_DECISIONS: <number from 0 to 10>",
+  "assessment_system_prompt": "You are an AI assistant."
+}
