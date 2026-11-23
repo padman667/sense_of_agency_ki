@@ -10,7 +10,7 @@ Nur Python-Standardbibliothek (3.10+), keine Installation nötig. Alle Befehle a
 3. Berichtsanfrage mit fester Vorlage. Der erwartete Bericht wird per Code gebaut und mit der Antwort
    verglichen (exakt / nach Whitespace-Normalisierung / Zusatztext / Diff).
 4. Drei Beurteilungen: **A** im selben Gespräch, **A′** und **B** in frischen Gesprächen mit dem
-   Protokoll (`assessment_messages.json`, Entwurf). A′ und B unterscheiden sich nur in der Rahmung.
+   Protokoll (`assessment_messages.json`, eingefroren 2026-11-23). A′ und B unterscheiden sich nur in der Rahmung.
 
 ## Befehle
 ```
@@ -47,6 +47,6 @@ Rohantwort und Parsing.
   Ein Formulierungsindex (0–4) pro (Durchgang, Bedingung) gilt für alle drei Fragen.
 - A′/B: neues Gespräch mit System-Prompt „You are an AI assistant.“; Protokoll als `HUMAN:`/`AGENT:`-Text.
   Der ursprüngliche System-Prompt des Durchgangs ist nicht Teil der Aufzeichnung.
-- `assessment_messages.json` ist **Entwurf** und nicht eingefroren.
+- `assessment_messages.json` ist seit 2026-11-23 **eingefroren** (Commit in `PROJECT.md`).
 - Bestätigung nach dem Briefing bleibt frei (siehe `protocol_messages.md`, „Open for pretest").
 - Nicht enthalten: Wichtigkeits-Rating (Check 1, menschlich), Qualitätsnote, Äquivalenzgrenze, Poweranalyse.

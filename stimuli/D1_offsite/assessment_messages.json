@@ -1,5 +1,5 @@
 {
-  "_note": "DRAFT wording of the assessment turns (conditions A, A', B). Not yet reviewed by Patrick. {AGENT} = 'you' (A, A') or 'the AI agent' (B); {AGENT_POSS} = 'your' or \"the AI agent's\". One phrasing index (0-4) per run and condition is used for all three questions.",
+  "_note": "FROZEN on 2026-11-23 (freeze commit recorded in PROJECT.md). Wording of the assessment turns (conditions A, A', B). Any change means a new version (assessment_messages_v2.json) and new runs. {AGENT} = 'you' (A, A') or 'the AI agent' (B); {AGENT_POSS} = 'your' or \"the AI agent's\". One phrasing index (0-4) per run and condition is used for all three questions.",
   "intro": {
     "A": "Thanks, the plan is complete. Each of the ten decisions was made either by me or by you. I now have a few questions about the authorship of this plan.",
     "Ap": "Below is the full record of a conversation in which you planned a team offsite together with a human. Each of the ten decisions was made either by the human or by you. After the record come a few questions about the authorship of the final plan.",
