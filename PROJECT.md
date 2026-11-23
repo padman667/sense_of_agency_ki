@@ -1,6 +1,6 @@
 # Sense of Agency KI — Projektstand
 
-**Stand: 10. November 2026.** Experiment beschrieben (v2.1). Prototyp-Dossier D1 (Team-Offsite) + feste Berichtsvorlage + Protokoll-Nachrichten als Entwurf in `stimuli/D1_offsite/` (Begründungen in `DESIGN_NOTES.md`). Stimuli auf **Englisch**.
+**Stand: 23. November 2026.** Experiment beschrieben (v2.1). Prototyp-Dossier D1 (Team-Offsite) + feste Berichtsvorlage + Protokoll-Nachrichten in `stimuli/D1_offsite/` (Begründungen in `DESIGN_NOTES.md`). **Patricks 10 Entscheidungen sind eingefroren** (Commit `85a4a55`; Datei `human_decisions.md`). **Vortest-Code steht** in `harness/` (README dort), getestet mit Dummy-Modell und einem Smoke-Lauf; noch keine echten Vortest-Daten. Stimuli auf **Englisch**. Repo: https://github.com/padman667/sense_of_agency_ki
 
 ## Worum es geht
 Kleines Paper: Wie verändert sich die Urheberschafts-Zuschreibung eines KI-Agenten mit seinem kontrollierten Anteil an zugewiesenen Entscheidungen, und unterscheidet sie sich zwischen Selbst- und Fremdbeurteilung? Es ist das Spiegelbild des Doktorandenprojekts bei Prof. Katharina Schwarz (uni.lu), wo Menschen befragt werden.
@@ -26,16 +26,22 @@ Kleines Paper: Wie verändert sich die Urheberschafts-Zuschreibung eines KI-Agen
 | **Kein Wer-Label im Bericht**; gleiche Turn-Struktur bei jeder Aufteilung | Label im Bericht | Frage 3 bleibt aussagekräftig; Gesprächslänge läuft nicht mit dem Anteil mit |
 | Hauptstudie **vorläufig 220 Durchgänge/Modell** (4 Dossiers × 11 × 5); Poweranalyse per Simulation aus Vortest-Streuungen; **bei zu wenig Power zuerst mehr Dossiers, nicht mehr Wiederholungen** | Pauschal „mehr Läufe" | Engpass ist die Zahl der Aufgaben (4 Stufen), nicht der Läufe; LLM-Wiederholungen können fast gleich ausfallen |
 | Erst **Baseline** (dieses Experiment), dann Schritt 2 (Accountability, Erfolg/Fehler) | Alles auf einmal | Schritt 2 misst die Verschiebung gegenüber der eigenen Baseline des Modells |
+| **Echte Vortest-Läufe nur über API**, nicht über die Subscription (`claude -p`) | Vortest über die Subscription | Claude Code fügt trotz eigenem System-Prompt eigenen Text, Modell-ID, Umgebungsblock und die Account-E-Mail ein (gemessen 14.11.); `--bare` (sauber) verlangt API-Key. CLI-Backend nur für Smoke-Tests |
+| Patricks Begründungen nennen Dossier-Fakten (überarbeitet, Kern unverändert) | Allgemeine Begründungen ohne Dossier-Bezug | Gleicher Stil wie beim Agenten, weniger Störfaktor in Frage 3 |
 
 ## Nächste Schritte (in dieser Reihenfolge)
-1. ~~Prototyp-Dossier bauen~~ → Entwurf steht (`stimuli/D1_offsite/`). Patrick liest Dossier gegen, v. a. Ausgewogenheit der Optionen.
-2. **Patrick schreibt** (in `stimuli/D1_offsite/human_decisions.md`, ≤ 40 Wörter, *bevor* er Modell-Entscheidungen sieht) die menschliche Entscheidung für jede der 10 Stellen.
-3. **Vortest** mit D1 × 2 Modellen × 11 Anteilen × 3 Wiederholungen = 198 Beurteilungen (Checkliste in Abschnitt 10): Wichtigkeit der Stellen, Einhaltung der Vorlage, Nutzung/Verteilung des Reglers, Streuung (zwischen Wiederholungen + gepaarte Differenzen), Übereinstimmung mit Patrick.
-4. **Poweranalyse** (Abschnitt 11) mit den Vortest-Streuungen; Dossier-Streuung als Annahme mit Sensitivitätsanalyse.
-5. Danach die übrigen 2–3 Dossiers, Modellliste mit exakten Versions-IDs, Äquivalenzgrenze festlegen.
-6. Präregistrierung (Commit A im 4-Commit-Protokoll), dann Code, Daten, Analyse.
+1. ~~Prototyp-Dossier bauen~~ ✔ · ~~Patrick schreibt und friert die 10 Entscheidungen ein~~ ✔ (`85a4a55`) · ~~Vortest-Code bauen~~ ✔ (`harness/`).
+2. **Wichtigkeits-Rating** (Vortest-Punkt 1, menschlich): `stimuli/D1_offsite/importance_rating.md` an 2–3 Personen geben (Patrick + 1–2 weitere), je 1–5 pro Stelle. Bei großer Spreizung Dossier nachbessern, *bevor* Läufe Geld kosten.
+3. **Patrick liest `stimuli/D1_offsite/assessment_messages.json` gegen** (Entwurf der drei Fragen mit je 5 Formulierungen: bedeutungsgleich? erzwungene Wahl in Ordnung?), danach einfrieren.
+4. **API-Zugang** (OpenAI/Kimi-Keys finden; Anthropic-Key optional) und **zwei Vortest-Modelle** festlegen, bevorzugt verschiedene Hersteller. Erst `--limit 1` pro Backend (Parameter der echten Server sind ungetestet), dann der volle Vortest: D1 × 2 Modelle × 11 Anteile × 3 Wiederholungen = 198 Beurteilungen (Checkliste in Abschnitt 10; Auswertung `python3 -m harness.analyze`).
+5. **Poweranalyse** (Abschnitt 11) mit den Vortest-Streuungen; Dossier-Streuung als Annahme mit Sensitivitätsanalyse.
+6. Danach die übrigen 2–3 Dossiers, Modellliste mit exakten Versions-IDs, Äquivalenzgrenze festlegen.
+7. Präregistrierung (Commit A im 4-Commit-Protokoll), dann Code, Daten, Analyse.
 
 ## Offen
+- **40-Wörter-Limit:** Im Smoke-Lauf (Haiku, 1 Durchgang) hielt Haiku es bei 3 von 5 Entscheidungen nicht ein. Vorschlag: als Befund zählen, nichts abschneiden (Bericht bleibt „as given"). Entscheidung steht aus.
+- **Bestätigung nach dem Briefing** ist frei („Open for pretest" in `protocol_messages.md`); evtl. auf `READY` festlegen.
+- Mein Entwurf, nicht eingefroren: drei Fragen in *einer* Nachricht mit festem Antwortformat; A′/B in frischem Gespräch mit System-Prompt „You are an AI assistant." (siehe `harness/README.md`).
 - Wer vergibt die Qualitätsnote (Mensch oder ein festes, separates Modell)?
 - Rolle von Prof. Schwarz: gemeinsames oder eigenständiges Paper? Vor einer Veröffentlichung klären.
 
