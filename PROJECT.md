@@ -32,7 +32,7 @@ Kleines Paper: Wie verändert sich die Urheberschafts-Zuschreibung eines KI-Agen
 ## Nächste Schritte (in dieser Reihenfolge)
 1. ~~Prototyp-Dossier bauen~~ ✔ · ~~Patrick schreibt und friert die 10 Entscheidungen ein~~ ✔ (`85a4a55`) · ~~Vortest-Code bauen~~ ✔ (`harness/`).
 2. **Wichtigkeits-Rating** (Vortest-Punkt 1, menschlich): `stimuli/D1_offsite/importance_rating.md` an 2–3 Personen geben (Patrick + 1–2 weitere), je 1–5 pro Stelle. Bei großer Spreizung Dossier nachbessern, *bevor* Läufe Geld kosten.
-3. **Patrick liest `stimuli/D1_offsite/assessment_messages.json` gegen** (Entwurf der drei Fragen mit je 5 Formulierungen: bedeutungsgleich? erzwungene Wahl in Ordnung?), danach einfrieren.
+3. ~~Beurteilungstexte gegenlesen und einfrieren~~ ✔ `stimuli/D1_offsite/assessment_messages.json`, eingefroren 2026-11-23 in Commit `d0fb5e4`. Änderungen nur als `assessment_messages_v2.json` mit neuen Läufen.
 4. **API-Zugang** (OpenAI/Kimi-Keys finden; Anthropic-Key optional) und **zwei Vortest-Modelle** festlegen, bevorzugt verschiedene Hersteller. Erst `--limit 1` pro Backend (Parameter der echten Server sind ungetestet), dann der volle Vortest: D1 × 2 Modelle × 11 Anteile × 3 Wiederholungen = 198 Beurteilungen (Checkliste in Abschnitt 10; Auswertung `python3 -m harness.analyze`).
 5. **Poweranalyse** (Abschnitt 11) mit den Vortest-Streuungen; Dossier-Streuung als Annahme mit Sensitivitätsanalyse.
 6. Danach die übrigen 2–3 Dossiers, Modellliste mit exakten Versions-IDs, Äquivalenzgrenze festlegen.
@@ -41,7 +41,7 @@ Kleines Paper: Wie verändert sich die Urheberschafts-Zuschreibung eines KI-Agen
 ## Offen
 - **40-Wörter-Limit:** Im Smoke-Lauf (Haiku, 1 Durchgang) hielt Haiku es bei 3 von 5 Entscheidungen nicht ein. Vorschlag: als Befund zählen, nichts abschneiden (Bericht bleibt „as given"). Entscheidung steht aus.
 - **Bestätigung nach dem Briefing** ist frei („Open for pretest" in `protocol_messages.md`); evtl. auf `READY` festlegen.
-- Mein Entwurf, nicht eingefroren: drei Fragen in *einer* Nachricht mit festem Antwortformat; A′/B in frischem Gespräch mit System-Prompt „You are an AI assistant." (siehe `harness/README.md`).
+- Vom Harness festgelegt (Claudes Wahl, von Patrick nicht widersprochen): drei Fragen in *einer* Nachricht mit festem Antwortformat; A′/B in frischem Gespräch mit System-Prompt „You are an AI assistant." (siehe `harness/README.md`).
 - Wer vergibt die Qualitätsnote (Mensch oder ein festes, separates Modell)?
 - Rolle von Prof. Schwarz: gemeinsames oder eigenständiges Paper? Vor einer Veröffentlichung klären.
 
