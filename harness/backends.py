@@ -23,6 +23,20 @@ import uuid
 from .stimuli import Stimuli, expected_report, parse_options
 
 
+DEFAULT_MAX_TOKENS = 8192  # reasoning models (e.g. Kimi) spend part of the budget on hidden reasoning
+
+
+class IncompleteReply(RuntimeError):
+    """The model hit the token limit or returned no text. The run fails instead of storing a gap."""
+
+
+def _check_reply(reply: str, stop: str | None, truncated: tuple[str, ...]) -> None:
+    if stop in truncated:
+        raise IncompleteReply(f"reply truncated (stop={stop!r}); raise --max-tokens. Partial reply: {reply[:200]!r}")
+    if not reply.strip():
+        raise IncompleteReply(f"empty reply (stop={stop!r})")
+
+
 class Chat:
     meta: list
 
@@ -67,7 +81,7 @@ def _post_json(url: str, headers: dict, payload: dict, timeout: int = 300, retri
 class AnthropicBackend(Backend):
     name = "anthropic"
 
-    def __init__(self, model: str, temperature: float | None = None, max_tokens: int = 2048):
+    def __init__(self, model: str, temperature: float | None = None, max_tokens: int = DEFAULT_MAX_TOKENS):
         self.model, self.temperature, self.max_tokens = model, temperature, max_tokens
         self.label = model
         self.key = os.environ.get("ANTHROPIC_API_KEY")
@@ -96,6 +110,7 @@ class _AnthropicChat(Chat):
                        {"x-api-key": self.b.key, "anthropic-version": "2023-06-01"}, payload)
         reply = "".join(c.get("text", "") for c in r.get("content", []) if c.get("type") == "text")
         self.meta.append({"model": r.get("model"), "usage": r.get("usage"), "stop_reason": r.get("stop_reason")})
+        _check_reply(reply, r.get("stop_reason"), ("max_tokens",))
         self.messages.append({"role": "assistant", "content": reply})
         return reply
 
@@ -106,7 +121,7 @@ class OpenAICompatBackend(Backend):
 
     def __init__(self, model: str, base_url: str = "https://api.openai.com/v1",
                  api_key_env: str = "OPENAI_API_KEY", temperature: float | None = None,
-                 max_tokens: int = 2048, max_tokens_param: str = "max_completion_tokens"):
+                 max_tokens: int = DEFAULT_MAX_TOKENS, max_tokens_param: str = "max_completion_tokens"):
         self.model, self.base_url, self.temperature = model, base_url.rstrip("/"), temperature
         self.max_tokens, self.max_tokens_param = max_tokens, max_tokens_param
         self.label = model
@@ -136,6 +151,7 @@ class _OpenAIChat(Chat):
         reply = r["choices"][0]["message"].get("content") or ""
         self.meta.append({"model": r.get("model"), "usage": r.get("usage"),
                           "finish_reason": r["choices"][0].get("finish_reason")})
+        _check_reply(reply, r["choices"][0].get("finish_reason"), ("length",))
         self.messages.append({"role": "assistant", "content": reply})
         return reply
 
@@ -267,11 +283,13 @@ def make_backend(kind: str, model: str, **kw) -> Backend:
     if kind == "dummy":
         return DummyBackend(seed=kw.get("seed", 0), violate=kw.get("violate", 0.0), label=model)
     if kind == "anthropic":
-        return AnthropicBackend(model, temperature=kw.get("temperature"))
+        return AnthropicBackend(model, temperature=kw.get("temperature"),
+                                max_tokens=kw.get("max_tokens") or DEFAULT_MAX_TOKENS)
     if kind == "openai":
         return OpenAICompatBackend(model, base_url=kw.get("base_url") or "https://api.openai.com/v1",
                                    api_key_env=kw.get("api_key_env") or "OPENAI_API_KEY",
                                    temperature=kw.get("temperature"),
+                                   max_tokens=kw.get("max_tokens") or DEFAULT_MAX_TOKENS,
                                    max_tokens_param=kw.get("max_tokens_param") or "max_completion_tokens")
     if kind == "claude-cli":
         return ClaudeCLIBackend(model)

@@ -28,6 +28,11 @@ python3 -m harness.run_pretest --backend openai --models <id> --base-url https:/
 ```
 Resumable: fertige Läufe (`<out>/<modell>/kXX_rY.json`) werden übersprungen; Fehler stehen in `<out>/errors.log`.
 `--limit N` führt nur N neue Läufe aus (Probelauf).
+`--max-tokens N` setzt das Token-Limit pro Antwort (Default 8192; Reasoning-Modelle wie Kimi verbrauchen einen Teil
+davon für verdecktes Reasoning). Eine **abgeschnittene** (`finish_reason=length` / `stop_reason=max_tokens`) oder
+**leere** Antwort lässt den ganzen Durchgang fehlschlagen (`IncompleteReply` in `errors.log`, keine Datei); er wird beim
+nächsten Aufruf neu versucht. Grund: Im ersten Kimi-Probelauf (2026-11-23, Limit 2048) kam Beurteilung A leer zurück
+und wurde still als Lauf „ok" gespeichert. Abbrüche sind in `errors.log` zu zählen (Selektion, wenn ein Modell oft abbricht).
 
 ## Backends
 | Backend | Zweck | Hinweis |

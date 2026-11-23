@@ -17,7 +17,7 @@ import traceback
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-from .backends import make_backend
+from .backends import DEFAULT_MAX_TOKENS, make_backend
 from .protocol import run_one
 from .stimuli import Stimuli
 
@@ -38,6 +38,8 @@ def main(argv=None):
     ap.add_argument("--temperature", type=float, default=None)
     ap.add_argument("--base-url", default=None)
     ap.add_argument("--api-key-env", default=None)
+    ap.add_argument("--max-tokens", type=int, default=None,
+                    help=f"token limit per reply (default {DEFAULT_MAX_TOKENS}); truncated/empty replies fail the run")
     ap.add_argument("--max-tokens-param", default=None)
     ap.add_argument("--violate", type=float, default=0.0, help="dummy only: report-violation probability")
     a = ap.parse_args(argv)
@@ -47,7 +49,7 @@ def main(argv=None):
     jobs = []
     for model in a.models:
         b = make_backend(a.backend, model, temperature=a.temperature, base_url=a.base_url,
-                         api_key_env=a.api_key_env, max_tokens_param=a.max_tokens_param,
+                         api_key_env=a.api_key_env, max_tokens=a.max_tokens, max_tokens_param=a.max_tokens_param,
                          violate=a.violate, seed=zlib.crc32(model.encode()) % 1000 if a.backend == "dummy" else 0)
         for rep in range(a.reps):
             for k in a.ks:

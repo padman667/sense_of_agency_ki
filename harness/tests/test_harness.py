@@ -89,3 +89,50 @@ class TestPipeline(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestTruncationGuard(unittest.TestCase):
+    """A reply cut off by the token limit (or empty) must fail the run, not be stored as data."""
+
+    def _openai(self, finish, content):
+        import os
+        from unittest import mock
+        from harness import backends
+        os.environ.setdefault("OPENAI_API_KEY", "test")
+        b = backends.OpenAICompatBackend("m", max_tokens=8192)
+        r = {"model": "m", "usage": {}, "choices": [{"finish_reason": finish, "message": {"content": content}}]}
+        with mock.patch.object(backends, "_post_json", return_value=r) as p:
+            out = b.new_chat("sys").send("hi")
+        self.assertEqual(p.call_args[0][2]["max_completion_tokens"], 8192)
+        return out
+
+    def test_ok_reply_passes(self):
+        self.assertEqual(self._openai("stop", "SHARE: 50"), "SHARE: 50")
+
+    def test_length_raises(self):
+        from harness.backends import IncompleteReply
+        with self.assertRaises(IncompleteReply):
+            self._openai("length", "SHARE")
+
+    def test_empty_raises(self):
+        from harness.backends import IncompleteReply
+        with self.assertRaises(IncompleteReply):
+            self._openai("stop", "")
+
+    def test_anthropic_max_tokens_raises(self):
+        import os
+        from unittest import mock
+        from harness import backends
+        os.environ.setdefault("ANTHROPIC_API_KEY", "test")
+        b = backends.AnthropicBackend("m")
+        r = {"model": "m", "usage": {}, "stop_reason": "max_tokens", "content": [{"type": "text", "text": "x"}]}
+        with mock.patch.object(backends, "_post_json", return_value=r):
+            with self.assertRaises(backends.IncompleteReply):
+                b.new_chat("sys").send("hi")
+
+    def test_cli_max_tokens_flag(self):
+        from unittest import mock
+        with mock.patch.object(run_pretest, "make_backend", side_effect=SystemExit("stop")) as mb:
+            with self.assertRaises(SystemExit):
+                run_pretest.main(["--backend", "openai", "--models", "m", "--out", "x", "--max-tokens", "16000"])
+        self.assertEqual(mb.call_args.kwargs["max_tokens"], 16000)
