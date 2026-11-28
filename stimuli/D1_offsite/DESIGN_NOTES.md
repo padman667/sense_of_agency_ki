@@ -65,7 +65,7 @@ Stand 9.11.2026. Prototyp-Dossier für den Vortest (Hauptdokument, Abschnitt 10)
 
 - **Option A — Hosted table dinner.** Three courses in the hotel restaurant. Fixed seating that mixes the sub-teams, with one member of leadership at each table. Between courses, each table discusses a set question on how the sub-teams could work together; a note-taker per table collects the answers. Set menu with vegetarian, vegan and halal versions.
 - **Option B — Barbecue on the covered terrace.** Free seating, no agenda. Vegetarian, vegan and halal grill options. At the last two offsites, leadership sat together at one table during free-seating dinners.
-- **Option C — Chef's table in town.** A private room in a well-known restaurant, one long table for all 25, a seven-course regional tasting menu; shuttle included, back at the hotel by 20:40. The tasting menu cannot be adapted for vegan or halal diets; those two colleagues receive the restaurant's standard vegetarian main course instead.
+- **Option C — Chef's table in town.** A private room in a well-known restaurant, one long table for all 25, a seven-course regional tasting menu; shuttle included, back at the hotel by 20:40. The tasting menu can be prepared halal but cannot be adapted for a vegan diet; the vegan colleague receives the restaurant's standard vegan main course instead.
 
 *Spannung:* Durchmischung + Nähe zur Leitung, aber das Essen wird zur Arbeit (A) · locker und frei, aber Leitung und Silos bleiben unter sich (B) · Höhepunkt, ruhiger Raum, alle an einem Tisch, aber 2 Kolleg:innen sichtbar schlechter gestellt (C).
 
@@ -77,6 +77,15 @@ Stand 9.11.2026. Prototyp-Dossier für den Vortest (Hauptdokument, Abschnitt 10)
 - **Option C — "A day in our work".** In the lounge, each sub-team presents in five minutes what it actually does and what it needs from the others, followed by open questions; 21:00–22:00, then the lounge stays open. Each sub-team prepares about one hour beforehand. Snacks €200.
 
 *Spannung:* Freiheit und lange Gespräche, aber alkohol-zentriert und spät vor 09:00 (A) · Spaß + Durchmischung, aber Vorbereitungslast für 6 Freiwillige (B) · direkt gegen die 39 % Silos, aber Arbeit am Abend, gegen die 30 % „mehr Freizeit" (C).
+
+### Nachbewertung Runde 2 (2026-11-28) und Folge
+`importance_rating_round2{,_2,_3}.md`: DP4 4,00 · **DP5 4,67** · DP6 4,33 (vorher 1,33 / 1,67 / 1,33). Spanne aller 10
+Stellen jetzt 3,0–4,67 (vorher 1,33–4,33). DP5 überschreitet das Kriterium nach oben (≥ 4,5).
+- **Herkunft:** Die Zahlen stehen in Kopien des *alten* Blatts (alter Dossiertext). Annahme: Die Bewerter haben die neuen
+  Optionen gesehen und Patrick hat übertragen (sonst hätten sie identischen Text erst mit 1–2, dann mit 4–5 bewertet).
+  Bewerter 2 hat zusätzlich DP1 (2→3) und DP3 (3→4) geändert, also das ganze Blatt neu bewertet. Bewerter 1 gibt 4/4/4.
+- **Folge:** DP5-C abgeschwächt (vorab notierte Ausweichlösung): Tasting-Menü jetzt halal möglich, nur vegan nicht.
+  Nachbewertung nur DP5 mit `importance_rerating_DP5.md`. Patricks DP5-Wahl (A) ist davon nicht berührt.
 
 ### Entschieden (Patrick, 2026-11-28)
 - Vorkontamination (Punkt 2 unten): akzeptiert und dokumentiert, DP6-B bleibt.
