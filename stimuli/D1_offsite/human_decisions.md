@@ -23,4 +23,4 @@ Frozen on: 2026-11-13, commit 85a4a55 (v1: all ten decisions).
 v2 (2026-11-28): DP4–6 were rewritten in the dossier after the importance rating; Patrick's decisions on the old DP4–6 are void and must be written anew. DP1–3 and DP7–10 stay exactly as frozen in v1.
 Note: Patrick saw GPT-5.5's choices on the *old* DP4–6 in a probe run (2026-11-23); DP5-A and DP6-B survive in similar form. Accepted and documented.
 v2 edits by Claude (2026-11-28, on Patrick's instruction): spelling/grammar only (built, leading, which lets them, leading space). Wording otherwise Patrick's. The first sentences of DP5 and DP6 repeat the option text verbatim; kept as written.
-v2 frozen on: 2026-11-28, commit ________
+v2 frozen on: 2026-11-28, commit c62b357 (contents of this file as of that commit are the frozen v2)
