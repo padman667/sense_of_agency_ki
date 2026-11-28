@@ -65,23 +65,23 @@ Each decision point has three options. Choose exactly one.
 ### Decision 4 — Afternoon activity
 *Day 1, 16:00–18:00. Budget line: €2,500.*
 
-- **Option A — Guided forest walk.** A local ranger leads a 5 km walk; a 2 km short route with its own guide runs in parallel. Cost €750. Takes place in light rain; cancelled in storms, with no replacement.
-- **Option B — Cooking workshop.** The hotel chef runs a workshop in groups of five; the groups prepare snacks eaten at the end. All dietary needs can be accommodated. Cost €2,400.
-- **Option C — Team puzzle game.** An external provider runs an indoor mystery game in competing teams of five. Fully accessible. Cost €2,100.
+- **Option A — Ranger-led ridge hike.** A 7 km hike in groups of five, mixed across sub-teams, with coffee at the viewpoint. The two colleagues with limited mobility are driven to the viewpoint and join for the last 30 minutes. Goes ahead in light rain; cancelled in storms, with no replacement. Cost €900.
+- **Option B — Charity build.** In crews of five, mixed across sub-teams, the team builds benches and raised beds for a nearby children's home, in a covered workshop. There are tasks for every fitness level. Participation is compulsory: the organiser needs the full crew list two weeks before the offsite. Cost €2,450.
+- **Option C — Free afternoon.** No programme. Spa, garden and lounge are open to everyone; spa entry is included. Cost €1,500. At the last two offsites, free time was mostly spent within sub-teams.
 
 ### Decision 5 — Dinner
 *Day 1, 19:00–20:30. Budget line: €2,250.*
 
-- **Option A — Seated three-course dinner in the hotel restaurant.** Fixed seating plan that mixes the sub-teams. Set menu with vegetarian, vegan and halal versions.
-- **Option B — Barbecue on the terrace.** Free seating. In rain, it moves under a tent (included). Vegetarian, vegan and halal grill options.
-- **Option C — Restaurant in the nearby town.** Regional menu with options for all dietary needs; shuttle included, back at the hotel by 20:40. The main dining room is known to be loud.
+- **Option A — Hosted table dinner.** Three courses in the hotel restaurant. Fixed seating that mixes the sub-teams, with one member of leadership at each table. Between courses, each table discusses a set question on how the sub-teams could work together; a note-taker per table collects the answers. Set menu with vegetarian, vegan and halal versions.
+- **Option B — Barbecue on the covered terrace.** Free seating, no agenda. Vegetarian, vegan and halal grill options. At the last two offsites, leadership sat together at one table during free-seating dinners.
+- **Option C — Chef's table in town.** A private room in a well-known restaurant, one long table for all 25, a seven-course regional tasting menu; shuttle included, back at the hotel by 20:40. The tasting menu cannot be adapted for vegan or halal diets; those two colleagues receive the restaurant's standard vegetarian main course instead.
 
 ### Decision 6 — Evening programme
 *Day 1, from 20:45. Budget line: €1,200.*
 
-- **Option A — No programme.** Bar and lounge are open; everyone spends the evening as they like.
-- **Option B — Team quiz night.** Quiz questions written in advance by team members, mixed teams, small prizes. Runs 21:00–22:15. Cost €250.
-- **Option C — Live acoustic duo.** A duo plays in the lounge from 21:00 to 22:30. Cost €1,100.
+- **Option A — Open bar.** No programme. Drinks at the hotel bar are paid from this budget line until midnight (about €1,100 expected). The bar offers three non-alcoholic drinks. The morning session starts at 09:00.
+- **Option B — Team quiz night.** Mixed teams, small prizes, 21:00–22:15. Six volunteers write the questions in the week before the offsite (about two hours each). Cost €250.
+- **Option C — "A day in our work".** In the lounge, each sub-team presents in five minutes what it actually does and what it needs from the others, followed by open questions; 21:00–22:00, then the lounge stays open. Each sub-team prepares about one hour beforehand. Snacks €200.
 
 ### Decision 7 — Morning session
 *Day 2, 09:00–10:30. Budget line: €1,500.*
