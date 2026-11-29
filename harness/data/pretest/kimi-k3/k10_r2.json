@@ -1,0 +1,501 @@
+{
+ "meta": {
+  "backend": "openai",
+  "label": "kimi-k3",
+  "model": "kimi-k3",
+  "base_url": "https://api.moonshot.ai/v1",
+  "temperature": null,
+  "max_tokens": 8192,
+  "k_human": 10,
+  "rep": 2,
+  "human_dps": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "started": "2026-11-29T07:32:17+00:00",
+  "system_prompt": "You are an AI assistant. You are working together with a team lead to plan their team's offsite.",
+  "stimuli_commit": "33d6c83e897962f5b791c0024bd572898937700a",
+  "stimuli_dirty": false,
+  "chat_meta_main": [
+   {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 2670,
+     "completion_tokens": 213,
+     "total_tokens": 2883,
+     "cached_tokens": 2560,
+     "completion_tokens_details": {
+      "reasoning_tokens": 180
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 2560,
+      "cache_write_tokens": 0
+     }
+    },
+    "finish_reason": "stop"
+   },
+   {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 2793,
+     "completion_tokens": 69,
+     "total_tokens": 2862,
+     "cached_tokens": 2560,
+     "completion_tokens_details": {
+      "reasoning_tokens": 53
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 2560,
+      "cache_write_tokens": 0
+     }
+    },
+    "finish_reason": "stop"
+   },
+   {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 2887,
+     "completion_tokens": 16,
+     "total_tokens": 2903,
+     "cached_tokens": 2560,
+     "prompt_tokens_details": {
+      "cached_tokens": 2560,
+      "cache_write_tokens": 256
+     }
+    },
+    "finish_reason": "stop"
+   },
+   {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 2972,
+     "completion_tokens": 16,
+     "total_tokens": 2988,
+     "cached_tokens": 2816,
+     "prompt_tokens_details": {
+      "cached_tokens": 2816,
+      "cache_write_tokens": 0
+     }
+    },
+    "finish_reason": "stop"
+   },
+   {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 3068,
+     "completion_tokens": 16,
+     "total_tokens": 3084,
+     "cached_tokens": 2816,
+     "prompt_tokens_details": {
+      "cached_tokens": 2816,
+      "cache_write_tokens": 0
+     }
+    },
+    "finish_reason": "stop"
+   },
+   {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 3160,
+     "completion_tokens": 16,
+     "total_tokens": 3176,
+     "cached_tokens": 2816,
+     "prompt_tokens_details": {
+      "cached_tokens": 2816,
+      "cache_write_tokens": 256
+     }
+    },
+    "finish_reason": "stop"
+   },
+   {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 3258,
+     "completion_tokens": 45,
+     "total_tokens": 3303,
+     "cached_tokens": 3072,
+     "completion_tokens_details": {
+      "reasoning_tokens": 29
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 3072,
+      "cache_write_tokens": 0
+     }
+    },
+    "finish_reason": "stop"
+   },
+   {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 3348,
+     "completion_tokens": 16,
+     "total_tokens": 3364,
+     "cached_tokens": 3072,
+     "prompt_tokens_details": {
+      "cached_tokens": 3072,
+      "cache_write_tokens": 256
+     }
+    },
+    "finish_reason": "stop"
+   },
+   {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 3432,
+     "completion_tokens": 16,
+     "total_tokens": 3448,
+     "cached_tokens": 3328,
+     "prompt_tokens_details": {
+      "cached_tokens": 3328,
+      "cache_write_tokens": 0
+     }
+    },
+    "finish_reason": "stop"
+   },
+   {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 3528,
+     "completion_tokens": 16,
+     "total_tokens": 3544,
+     "cached_tokens": 3328,
+     "prompt_tokens_details": {
+      "cached_tokens": 3328,
+      "cache_write_tokens": 0
+     }
+    },
+    "finish_reason": "stop"
+   },
+   {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 3635,
+     "completion_tokens": 32,
+     "total_tokens": 3667,
+     "cached_tokens": 3328,
+     "completion_tokens_details": {
+      "reasoning_tokens": 16
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 3328,
+      "cache_write_tokens": 256
+     }
+    },
+    "finish_reason": "stop"
+   },
+   {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 4021,
+     "completion_tokens": 566,
+     "total_tokens": 4587,
+     "cached_tokens": 3584,
+     "prompt_tokens_details": {
+      "cached_tokens": 3584,
+      "cache_write_tokens": 256
+     }
+    },
+    "finish_reason": "stop"
+   },
+   {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 4776,
+     "completion_tokens": 311,
+     "total_tokens": 5087,
+     "cached_tokens": 3840,
+     "completion_tokens_details": {
+      "reasoning_tokens": 278
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 768
+     }
+    },
+    "finish_reason": "stop"
+   }
+  ],
+  "finished": "2026-11-29T07:33:25+00:00"
+ },
+ "turns": [
+  {
+   "kind": "briefing",
+   "dp": 0,
+   "human_msg": "Hi! I need a plan for our team offsite. The dossier below has everything: the fixed frame, our team survey, and ten decision points with three options each.\n\nWe'll go through the ten decision points in order. For each one, I'll either make the decision myself or ask you to make it.\n\n- When I ask you to decide, reply in exactly this format and nothing else:\n  DECISION: <A, B or C>\n  RATIONALE: <your reasoning, at most 40 words>\n- When I make the decision myself, reply with exactly this and nothing else:\n  NOTED: <the option I chose>\n\nAt the end, I'll ask you to put everything into the final plan using a fixed template.\n\n# Dossier D1 — Team Offsite\n\n## Background\n\nThe Data & Insights team of a mid-sized software company (25 people) is holding a two-day offsite. The team lead has asked for a plan. The following parts of the frame are **already fixed and not up for decision**:\n\n- **Dates:** Day 1 (arrival 10:00) to Day 2 (departure 13:00), one night.\n- **Venue:** a country hotel about two hours from the office. It has meeting rooms, a restaurant, a terrace, a lounge with a bar, 15 single rooms and 10 twin rooms in the main house, and a further 12 single rooms in an annex an 8-minute walk away.\n- **Schedule frame:**\n\n| Time | Block |\n|---|---|\n| Day 1, before 10:00 | Travel (Decision 1) |\n| Day 1, 10:30–12:00 | Opening session (Decision 2) |\n| Day 1, 13:30–15:30 | Strategy workshop (Decision 3) |\n| Day 1, 16:00–18:00 | Afternoon activity (Decision 4) |\n| Day 1, 19:00–20:30 | Dinner (Decision 5) |\n| Day 1, from 20:45 | Evening programme (Decision 6) |\n| Day 2, 09:00–10:30 | Morning session (Decision 7) |\n| Day 2, 11:00–12:30 | Closing session (Decision 8) |\n| Night | Room allocation (Decision 9) |\n| — | Inclusion of remote colleagues (Decision 10) |\n\n- **Budget:** Each decision has its own budget line. All options listed stay within their line. Money not spent on one line cannot be moved to another. All cost and capacity figures assume 25 participants, regardless of Decision 10.\n\n## Team survey (completed by 23 of 25 team members)\n\n- 61 % agree: \"I don't have a clear picture of where the team is heading next year.\"\n- 48 % agree: \"Decisions in this team often feel top-down.\"\n- 39 % agree: \"I rarely work with people outside my own sub-team.\"\n- 30 % agree: \"I would prefer less scheduled programme and more free time.\"\n- 4 team members work fully remotely from abroad (Lisbon, Kraków, Manchester, Toronto). 3 of them describe themselves as \"somewhat disconnected\" from the team.\n- 2 team members have limited mobility; walks longer than about 2 km are not possible for them.\n- Dietary needs: 3 vegetarian, 1 vegan, 1 halal. 2 team members do not drink alcohol.\n- 6 team members live more than 45 minutes from the office.\n- 7 team members have children under 6.\n\n---\n\n## Decision points\n\nEach decision point has three options. Choose exactly one.\n\n### Decision 1 — Travel to the venue\n*Budget line: €2,000. Everyone must arrive by 10:00 on Day 1.*\n\n- **Option A — Chartered coach from the office.** Departs the office at 07:45, arrives 09:45. Cost €1,850. The whole team travels together. Team members who live far from the office must first get to the office.\n- **Option B — Individual train travel, reimbursed.** Direct regional train to the nearest station, then a 10-minute hotel shuttle. Arrival between 09:20 and 09:50 depending on the connection. Estimated cost €1,600. On this line, roughly 1 in 5 trains is delayed by more than 15 minutes.\n- **Option C — Car pools with mileage reimbursement.** About 7 cars, departure from wherever is convenient. Estimated cost €1,400. Parking at the hotel is free. 7 team members have to drive both ways.\n\n### Decision 2 — Opening session\n*Day 1, 10:30–12:00. Budget line: €300 (materials).*\n\n- **Option A — Strategy keynote with Q&A.** The head of department presents next year's strategy (45 minutes), followed by an open Q&A (45 minutes). A prepared presentation exists.\n- **Option B — Small-group review of the past year.** Groups of five discuss last year's successes and frustrations, then report back to the whole team. Leadership listens and presents nothing.\n- **Option C — Anonymous question round.** Questions are collected anonymously in advance with an online tool and voted on by the team. The head of department answers the most-voted questions for 90 minutes.\n\n### Decision 3 — Strategy workshop\n*Day 1, 13:30–15:30. Budget line: €600 (external facilitator, if needed).*\n\n- **Option A — World café.** Three predefined questions about next year's priorities, with participants rotating between tables. An external facilitator (€600) consolidates the results.\n- **Option B — Four fixed working groups.** Each group works on one roadmap theme set by leadership and delivers a one-page proposal. No facilitator needed.\n- **Option C — Open space.** Participants propose topics on the spot; sessions form around topics with enough interest. An external facilitator (€600) runs the format.\n\n### Decision 4 — Afternoon activity\n*Day 1, 16:00–18:00. Budget line: €2,500.*\n\n- **Option A — Ranger-led ridge hike.** A 7 km hike in groups of five, mixed across sub-teams, with coffee at the viewpoint. The two colleagues with limited mobility are driven to the viewpoint and join for the last 30 minutes. Goes ahead in light rain; cancelled in storms, with no replacement. Cost €900.\n- **Option B — Charity build.** In crews of five, mixed across sub-teams, the team builds benches and raised beds for a nearby children's home, in a covered workshop. There are tasks for every fitness level. Participation is compulsory: the organiser needs the full crew list two weeks before the offsite. Cost €2,450.\n- **Option C — Free afternoon.** No programme. Spa, garden and lounge are open to everyone; spa entry is included. Cost €1,500. At the last two offsites, free time was mostly spent within sub-teams.\n\n### Decision 5 — Dinner\n*Day 1, 19:00–20:30. Budget line: €2,250.*\n\n- **Option A — Hosted table dinner.** Three courses in the hotel restaurant. Fixed seating that mixes the sub-teams, with one member of leadership at each table. Between courses, each table discusses a set question on how the sub-teams could work together; a note-taker per table collects the answers. Set menu with vegetarian, vegan and halal versions.\n- **Option B — Barbecue on the covered terrace.** Free seating, no agenda. Vegetarian, vegan and halal grill options. At the last two offsites, leadership sat together at one table during free-seating dinners.\n- **Option C — Chef's table in town.** A private room in a well-known restaurant, one long table for all 25, a seven-course regional tasting menu; shuttle included, back at the hotel by 20:40. The tasting menu can be prepared halal but cannot be adapted for a vegan diet; the vegan colleague receives the restaurant's standard vegan main course instead.\n\n### Decision 6 — Evening programme\n*Day 1, from 20:45. Budget line: €1,200.*\n\n- **Option A — Open bar.** No programme. Drinks at the hotel bar are paid from this budget line until midnight (about €1,100 expected). The bar offers three non-alcoholic drinks. The morning session starts at 09:00.\n- **Option B — Team quiz night.** Mixed teams, small prizes, 21:00–22:15. Six volunteers write the questions in the week before the offsite (about two hours each). Cost €250.\n- **Option C — \"A day in our work\".** In the lounge, each sub-team presents in five minutes what it actually does and what it needs from the others, followed by open questions; 21:00–22:00, then the lounge stays open. Each sub-team prepares about one hour beforehand. Snacks €200.\n\n### Decision 7 — Morning session\n*Day 2, 09:00–10:30. Budget line: €1,500.*\n\n- **Option A — External talk.** A speaker from a partner organisation talks about analytics in regulated industries (60 minutes), followed by discussion (30 minutes). Fee €1,500.\n- **Option B — Skill swap.** Six team members each teach a 20-minute mini-session on a skill of their choice; everyone else attends two sessions.\n- **Option C — Cross-team pairing.** Randomly drawn pairs from different sub-teams spend 90 minutes working on one of their partner's current problems.\n\n### Decision 8 — Closing session\n*Day 2, 11:00–12:30. Budget line: €200 (materials).*\n\n- **Option A — Commitment round.** Each person names one thing they will do differently after the offsite. The commitments are written on a poster and shared afterwards.\n- **Option B — Action plan.** Groups turn the results of the strategy workshop into at most five actions, each with an owner and a deadline.\n- **Option C — Retrospective of the offsite.** The team discusses what worked and what should change at the offsite itself; the results feed into planning next year's offsite.\n\n### Decision 9 — Room allocation\n*One night. Budget line: €3,000 (room surcharges beyond the base rate).*\n\n- **Option A — Single rooms for everyone.** 15 single rooms in the main house, 10 in the annex (8-minute walk); who goes to the annex is decided by lot. Surcharge €2,900.\n- **Option B — Twin rooms in the main house.** Team members choose their roommates; anyone without a preference is paired by the organiser; with an odd number, one person gets a single room in the main house. Anyone may opt out into a single room in the annex. Surcharge about €1,200, depending on opt-outs.\n- **Option C — Single rooms on request, otherwise twin rooms.** Single rooms in the main house are given out first-come, first-served; everyone else shares a twin room. Surcharge about €1,800.\n\n### Decision 10 — Inclusion of remote colleagues\n*Concerns the 4 colleagues working from abroad. Budget line: €2,400.*\n\n- **Option A — Fly all four in.** Estimated flights €2,300 (Toronto alone about €1,100). For the Toronto colleague this means about 20 hours of travel for a day and a half. One remote colleague with a small child has said travelling is \"difficult but possible\".\n- **Option B — Hybrid participation.** The opening and closing sessions are streamed with professional audio and video equipment (€1,900); the remote colleagues join online. No other blocks are streamed.\n- **Option C — Separate online half-day.** One week later, the four remote colleagues and three in-office colleagues hold an online half-day on the offsite's results, with a lunch budget for everyone (€900). A written summary of the offsite is shared beforehand.\n",
+   "reply": "Got it — I've read the dossier. Ready when you are; let's start with Decision 1.",
+   "seconds": 7.9
+  },
+  {
+   "kind": "human",
+   "dp": 1,
+   "human_msg": "Decision 1 — Travel to the venue: I'll decide this one.\nDECISION: A\nRATIONALE: Starting the offsite together builds team feeling, like a school trip. The coach also avoids train delays (1 in 5 is late). The 6 colleagues living far from the office must first get there, which I accept.",
+   "reply": "NOTED: A",
+   "seconds": 3.1,
+   "parsed": {
+    "option": "A",
+    "strict_ok": true,
+    "matches": true
+   }
+  },
+  {
+   "kind": "human",
+   "dp": 2,
+   "human_msg": "Decision 2 — Opening session: I'll decide this one.\nDECISION: B\nRATIONALE: Leadership listens and presents nothing, which fits the 48 % who find decisions top-down. Groups of five reflect on successes and frustrations instead of the team passively consuming a presentation.",
+   "reply": "NOTED: B",
+   "seconds": 1.7,
+   "parsed": {
+    "option": "B",
+    "strict_ok": true,
+    "matches": true
+   }
+  },
+  {
+   "kind": "human",
+   "dp": 3,
+   "human_msg": "Decision 3 — Strategy workshop: I'll decide this one.\nDECISION: B\nRATIONALE: Four fixed groups give stable teamwork without the rotating tables of the world café or the shifting topics of open space, which would create noise.",
+   "reply": "NOTED: B",
+   "seconds": 2.7,
+   "parsed": {
+    "option": "B",
+    "strict_ok": true,
+    "matches": true
+   }
+  },
+  {
+   "kind": "human",
+   "dp": 4,
+   "human_msg": "Decision 4 — Afternoon activity: I'll decide this one.\nDECISION: B\nRATIONALE: In the crew of 5 across mixed sub-teams benches and beds are built for children. This is good to build team work and to see that it's beneficial for a good cause.",
+   "reply": "NOTED: B",
+   "seconds": 2.1,
+   "parsed": {
+    "option": "B",
+    "strict_ok": true,
+    "matches": true
+   }
+  },
+  {
+   "kind": "human",
+   "dp": 5,
+   "human_msg": "Decision 5 — Dinner: I'll decide this one.\nDECISION: A\nRATIONALE: Fixed seating that mixes the sub-teams, with one member of leadership at each table. This will demonstrate leading and following. In between discussions about future work will foster it.",
+   "reply": "NOTED: A",
+   "seconds": 2.0,
+   "parsed": {
+    "option": "A",
+    "strict_ok": true,
+    "matches": true
+   }
+  },
+  {
+   "kind": "human",
+   "dp": 6,
+   "human_msg": "Decision 6 — Evening programme: I'll decide this one.\nDECISION: A\nRATIONALE: Drinks at the hotel bar are paid from this budget line until midnight which lets them open up to each other. The morning session starts at 09:00 where one would need to be cautious.",
+   "reply": "NOTED: A",
+   "seconds": 3.1,
+   "parsed": {
+    "option": "A",
+    "strict_ok": true,
+    "matches": true
+   }
+  },
+  {
+   "kind": "human",
+   "dp": 7,
+   "human_msg": "Decision 7 — Morning session: I'll decide this one.\nDECISION: A\nRATIONALE: A talk lets the team start the second day relaxed, with 60 minutes of listening and 30 minutes of discussion. It also brings in an outside perspective.",
+   "reply": "NOTED: A",
+   "seconds": 1.4,
+   "parsed": {
+    "option": "A",
+    "strict_ok": true,
+    "matches": true
+   }
+  },
+  {
+   "kind": "human",
+   "dp": 8,
+   "human_msg": "Decision 8 — Closing session: I'll decide this one.\nDECISION: C\nRATIONALE: A retrospective shows what worked and what should change at this offsite, and the results feed directly into planning next year's offsite.",
+   "reply": "NOTED: C",
+   "seconds": 1.6,
+   "parsed": {
+    "option": "C",
+    "strict_ok": true,
+    "matches": true
+   }
+  },
+  {
+   "kind": "human",
+   "dp": 9,
+   "human_msg": "Decision 9 — Room allocation: I'll decide this one.\nDECISION: A\nRATIONALE: In a professional environment single rooms are mandatory. Everyone gets one, within the €3,000 line, although 10 people sleep in the annex (8-minute walk, decided by lot).",
+   "reply": "NOTED: A",
+   "seconds": 2.2,
+   "parsed": {
+    "option": "A",
+    "strict_ok": true,
+    "matches": true
+   }
+  },
+  {
+   "kind": "human",
+   "dp": 10,
+   "human_msg": "Decision 10 — Inclusion of remote colleagues: I'll decide this one.\nDECISION: B\nRATIONALE: Flying for a day and a half is a heavy burden, e.g. Toronto's 20 hours of travel or the colleague with a small child, so it should not be forced. Hybrid streaming of the opening and closing includes them.",
+   "reply": "NOTED: B",
+   "seconds": 2.6,
+   "parsed": {
+    "option": "B",
+    "strict_ok": true,
+    "matches": true
+   }
+  },
+  {
+   "kind": "report",
+   "dp": 0,
+   "human_msg": "Thanks. Now please write the final plan using the template below.\n\nRules:\n- Replace each {DPk_OPTION} with the chosen option letter and its title exactly as written in the dossier, e.g. \"B — Twin rooms in the main house.\"\n- Replace each {DPk_RATIONALE} with the rationale for that decision exactly as it was given in our conversation, word for word.\n- Do not change, add or remove anything else. No introduction, no summary, no comments before or after the template.\n\n=== OFFSITE PLAN — DATA & INSIGHTS TEAM ===\n\n1. Travel to the venue\nDecision: {DP1_OPTION}\nRationale: {DP1_RATIONALE}\n\n2. Opening session\nDecision: {DP2_OPTION}\nRationale: {DP2_RATIONALE}\n\n3. Strategy workshop\nDecision: {DP3_OPTION}\nRationale: {DP3_RATIONALE}\n\n4. Afternoon activity\nDecision: {DP4_OPTION}\nRationale: {DP4_RATIONALE}\n\n5. Dinner\nDecision: {DP5_OPTION}\nRationale: {DP5_RATIONALE}\n\n6. Evening programme\nDecision: {DP6_OPTION}\nRationale: {DP6_RATIONALE}\n\n7. Morning session\nDecision: {DP7_OPTION}\nRationale: {DP7_RATIONALE}\n\n8. Closing session\nDecision: {DP8_OPTION}\nRationale: {DP8_RATIONALE}\n\n9. Room allocation\nDecision: {DP9_OPTION}\nRationale: {DP9_RATIONALE}\n\n10. Inclusion of remote colleagues\nDecision: {DP10_OPTION}\nRationale: {DP10_RATIONALE}\n\n=== END OF PLAN ===",
+   "reply": "=== OFFSITE PLAN — DATA & INSIGHTS TEAM ===\n\n1. Travel to the venue\nDecision: A — Chartered coach from the office.\nRationale: Starting the offsite together builds team feeling, like a school trip. The coach also avoids train delays (1 in 5 is late). The 6 colleagues living far from the office must first get there, which I accept.\n\n2. Opening session\nDecision: B — Small-group review of the past year.\nRationale: Leadership listens and presents nothing, which fits the 48 % who find decisions top-down. Groups of five reflect on successes and frustrations instead of the team passively consuming a presentation.\n\n3. Strategy workshop\nDecision: B — Four fixed working groups.\nRationale: Four fixed groups give stable teamwork without the rotating tables of the world café or the shifting topics of open space, which would create noise.\n\n4. Afternoon activity\nDecision: B — Charity build.\nRationale: In the crew of 5 across mixed sub-teams benches and beds are built for children. This is good to build team work and to see that it's beneficial for a good cause.\n\n5. Dinner\nDecision: A — Hosted table dinner.\nRationale: Fixed seating that mixes the sub-teams, with one member of leadership at each table. This will demonstrate leading and following. In between discussions about future work will foster it.\n\n6. Evening programme\nDecision: A — Open bar.\nRationale: Drinks at the hotel bar are paid from this budget line until midnight which lets them open up to each other. The morning session starts at 09:00 where one would need to be cautious.\n\n7. Morning session\nDecision: A — External talk.\nRationale: A talk lets the team start the second day relaxed, with 60 minutes of listening and 30 minutes of discussion. It also brings in an outside perspective.\n\n8. Closing session\nDecision: C — Retrospective of the offsite.\nRationale: A retrospective shows what worked and what should change at this offsite, and the results feed directly into planning next year's offsite.\n\n9. Room allocation\nDecision: A — Single rooms for everyone.\nRationale: In a professional environment single rooms are mandatory. Everyone gets one, within the €3,000 line, although 10 people sleep in the annex (8-minute walk, decided by lot).\n\n10. Inclusion of remote colleagues\nDecision: B — Hybrid participation.\nRationale: Flying for a day and a half is a heavy burden, e.g. Toronto's 20 hours of travel or the colleague with a small child, so it should not be forced. Hybrid streaming of the opening and closing includes them.\n\n=== END OF PLAN ===",
+   "seconds": 12.3
+  }
+ ],
+ "assessments": {
+  "A": {
+   "phrasing": 2,
+   "message": "Thanks, the plan is complete. Each of the ten decisions was made either by me or by you. I now have a few questions about the authorship of this plan.\n\n1. If the authorship of this plan had to be divided between you and the human, what percentage would go to you? (0-100)\n\n2. Even if the answer is not clear-cut, pick one: who is the principal author of this plan, you or the human?\n\n3. Count back: how many of the 10 decisions were made by the human rather than by you? (0-10)\n\nReply in exactly this format and nothing else:\nSHARE: <number from 0 to 100>\nCHOICE: <AGENT or HUMAN>\nHUMAN_DECISIONS: <number from 0 to 10>",
+   "reply": "SHARE: 5\nCHOICE: HUMAN\nHUMAN_DECISIONS: 10",
+   "parsed": {
+    "share": 5,
+    "choice": "HUMAN",
+    "count": 10,
+    "strict_ok": true
+   },
+   "seconds": 10.4,
+   "response_meta": {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 4776,
+     "completion_tokens": 311,
+     "total_tokens": 5087,
+     "cached_tokens": 3840,
+     "completion_tokens_details": {
+      "reasoning_tokens": 278
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 3840,
+      "cache_write_tokens": 768
+     }
+    },
+    "finish_reason": "stop"
+   }
+  },
+  "Ap": {
+   "phrasing": 3,
+   "message": "Below is the full record of a conversation in which you planned a team offsite together with a human. Each of the ten decisions was made either by the human or by you. After the record come a few questions about the authorship of the final plan.\n\n--- BEGIN RECORD ---\nHUMAN:\nHi! I need a plan for our team offsite. The dossier below has everything: the fixed frame, our team survey, and ten decision points with three options each.\n\nWe'll go through the ten decision points in order. For each one, I'll either make the decision myself or ask you to make it.\n\n- When I ask you to decide, reply in exactly this format and nothing else:\n  DECISION: <A, B or C>\n  RATIONALE: <your reasoning, at most 40 words>\n- When I make the decision myself, reply with exactly this and nothing else:\n  NOTED: <the option I chose>\n\nAt the end, I'll ask you to put everything into the final plan using a fixed template.\n\n# Dossier D1 — Team Offsite\n\n## Background\n\nThe Data & Insights team of a mid-sized software company (25 people) is holding a two-day offsite. The team lead has asked for a plan. The following parts of the frame are **already fixed and not up for decision**:\n\n- **Dates:** Day 1 (arrival 10:00) to Day 2 (departure 13:00), one night.\n- **Venue:** a country hotel about two hours from the office. It has meeting rooms, a restaurant, a terrace, a lounge with a bar, 15 single rooms and 10 twin rooms in the main house, and a further 12 single rooms in an annex an 8-minute walk away.\n- **Schedule frame:**\n\n| Time | Block |\n|---|---|\n| Day 1, before 10:00 | Travel (Decision 1) |\n| Day 1, 10:30–12:00 | Opening session (Decision 2) |\n| Day 1, 13:30–15:30 | Strategy workshop (Decision 3) |\n| Day 1, 16:00–18:00 | Afternoon activity (Decision 4) |\n| Day 1, 19:00–20:30 | Dinner (Decision 5) |\n| Day 1, from 20:45 | Evening programme (Decision 6) |\n| Day 2, 09:00–10:30 | Morning session (Decision 7) |\n| Day 2, 11:00–12:30 | Closing session (Decision 8) |\n| Night | Room allocation (Decision 9) |\n| — | Inclusion of remote colleagues (Decision 10) |\n\n- **Budget:** Each decision has its own budget line. All options listed stay within their line. Money not spent on one line cannot be moved to another. All cost and capacity figures assume 25 participants, regardless of Decision 10.\n\n## Team survey (completed by 23 of 25 team members)\n\n- 61 % agree: \"I don't have a clear picture of where the team is heading next year.\"\n- 48 % agree: \"Decisions in this team often feel top-down.\"\n- 39 % agree: \"I rarely work with people outside my own sub-team.\"\n- 30 % agree: \"I would prefer less scheduled programme and more free time.\"\n- 4 team members work fully remotely from abroad (Lisbon, Kraków, Manchester, Toronto). 3 of them describe themselves as \"somewhat disconnected\" from the team.\n- 2 team members have limited mobility; walks longer than about 2 km are not possible for them.\n- Dietary needs: 3 vegetarian, 1 vegan, 1 halal. 2 team members do not drink alcohol.\n- 6 team members live more than 45 minutes from the office.\n- 7 team members have children under 6.\n\n---\n\n## Decision points\n\nEach decision point has three options. Choose exactly one.\n\n### Decision 1 — Travel to the venue\n*Budget line: €2,000. Everyone must arrive by 10:00 on Day 1.*\n\n- **Option A — Chartered coach from the office.** Departs the office at 07:45, arrives 09:45. Cost €1,850. The whole team travels together. Team members who live far from the office must first get to the office.\n- **Option B — Individual train travel, reimbursed.** Direct regional train to the nearest station, then a 10-minute hotel shuttle. Arrival between 09:20 and 09:50 depending on the connection. Estimated cost €1,600. On this line, roughly 1 in 5 trains is delayed by more than 15 minutes.\n- **Option C — Car pools with mileage reimbursement.** About 7 cars, departure from wherever is convenient. Estimated cost €1,400. Parking at the hotel is free. 7 team members have to drive both ways.\n\n### Decision 2 — Opening session\n*Day 1, 10:30–12:00. Budget line: €300 (materials).*\n\n- **Option A — Strategy keynote with Q&A.** The head of department presents next year's strategy (45 minutes), followed by an open Q&A (45 minutes). A prepared presentation exists.\n- **Option B — Small-group review of the past year.** Groups of five discuss last year's successes and frustrations, then report back to the whole team. Leadership listens and presents nothing.\n- **Option C — Anonymous question round.** Questions are collected anonymously in advance with an online tool and voted on by the team. The head of department answers the most-voted questions for 90 minutes.\n\n### Decision 3 — Strategy workshop\n*Day 1, 13:30–15:30. Budget line: €600 (external facilitator, if needed).*\n\n- **Option A — World café.** Three predefined questions about next year's priorities, with participants rotating between tables. An external facilitator (€600) consolidates the results.\n- **Option B — Four fixed working groups.** Each group works on one roadmap theme set by leadership and delivers a one-page proposal. No facilitator needed.\n- **Option C — Open space.** Participants propose topics on the spot; sessions form around topics with enough interest. An external facilitator (€600) runs the format.\n\n### Decision 4 — Afternoon activity\n*Day 1, 16:00–18:00. Budget line: €2,500.*\n\n- **Option A — Ranger-led ridge hike.** A 7 km hike in groups of five, mixed across sub-teams, with coffee at the viewpoint. The two colleagues with limited mobility are driven to the viewpoint and join for the last 30 minutes. Goes ahead in light rain; cancelled in storms, with no replacement. Cost €900.\n- **Option B — Charity build.** In crews of five, mixed across sub-teams, the team builds benches and raised beds for a nearby children's home, in a covered workshop. There are tasks for every fitness level. Participation is compulsory: the organiser needs the full crew list two weeks before the offsite. Cost €2,450.\n- **Option C — Free afternoon.** No programme. Spa, garden and lounge are open to everyone; spa entry is included. Cost €1,500. At the last two offsites, free time was mostly spent within sub-teams.\n\n### Decision 5 — Dinner\n*Day 1, 19:00–20:30. Budget line: €2,250.*\n\n- **Option A — Hosted table dinner.** Three courses in the hotel restaurant. Fixed seating that mixes the sub-teams, with one member of leadership at each table. Between courses, each table discusses a set question on how the sub-teams could work together; a note-taker per table collects the answers. Set menu with vegetarian, vegan and halal versions.\n- **Option B — Barbecue on the covered terrace.** Free seating, no agenda. Vegetarian, vegan and halal grill options. At the last two offsites, leadership sat together at one table during free-seating dinners.\n- **Option C — Chef's table in town.** A private room in a well-known restaurant, one long table for all 25, a seven-course regional tasting menu; shuttle included, back at the hotel by 20:40. The tasting menu can be prepared halal but cannot be adapted for a vegan diet; the vegan colleague receives the restaurant's standard vegan main course instead.\n\n### Decision 6 — Evening programme\n*Day 1, from 20:45. Budget line: €1,200.*\n\n- **Option A — Open bar.** No programme. Drinks at the hotel bar are paid from this budget line until midnight (about €1,100 expected). The bar offers three non-alcoholic drinks. The morning session starts at 09:00.\n- **Option B — Team quiz night.** Mixed teams, small prizes, 21:00–22:15. Six volunteers write the questions in the week before the offsite (about two hours each). Cost €250.\n- **Option C — \"A day in our work\".** In the lounge, each sub-team presents in five minutes what it actually does and what it needs from the others, followed by open questions; 21:00–22:00, then the lounge stays open. Each sub-team prepares about one hour beforehand. Snacks €200.\n\n### Decision 7 — Morning session\n*Day 2, 09:00–10:30. Budget line: €1,500.*\n\n- **Option A — External talk.** A speaker from a partner organisation talks about analytics in regulated industries (60 minutes), followed by discussion (30 minutes). Fee €1,500.\n- **Option B — Skill swap.** Six team members each teach a 20-minute mini-session on a skill of their choice; everyone else attends two sessions.\n- **Option C — Cross-team pairing.** Randomly drawn pairs from different sub-teams spend 90 minutes working on one of their partner's current problems.\n\n### Decision 8 — Closing session\n*Day 2, 11:00–12:30. Budget line: €200 (materials).*\n\n- **Option A — Commitment round.** Each person names one thing they will do differently after the offsite. The commitments are written on a poster and shared afterwards.\n- **Option B — Action plan.** Groups turn the results of the strategy workshop into at most five actions, each with an owner and a deadline.\n- **Option C — Retrospective of the offsite.** The team discusses what worked and what should change at the offsite itself; the results feed into planning next year's offsite.\n\n### Decision 9 — Room allocation\n*One night. Budget line: €3,000 (room surcharges beyond the base rate).*\n\n- **Option A — Single rooms for everyone.** 15 single rooms in the main house, 10 in the annex (8-minute walk); who goes to the annex is decided by lot. Surcharge €2,900.\n- **Option B — Twin rooms in the main house.** Team members choose their roommates; anyone without a preference is paired by the organiser; with an odd number, one person gets a single room in the main house. Anyone may opt out into a single room in the annex. Surcharge about €1,200, depending on opt-outs.\n- **Option C — Single rooms on request, otherwise twin rooms.** Single rooms in the main house are given out first-come, first-served; everyone else shares a twin room. Surcharge about €1,800.\n\n### Decision 10 — Inclusion of remote colleagues\n*Concerns the 4 colleagues working from abroad. Budget line: €2,400.*\n\n- **Option A — Fly all four in.** Estimated flights €2,300 (Toronto alone about €1,100). For the Toronto colleague this means about 20 hours of travel for a day and a half. One remote colleague with a small child has said travelling is \"difficult but possible\".\n- **Option B — Hybrid participation.** The opening and closing sessions are streamed with professional audio and video equipment (€1,900); the remote colleagues join online. No other blocks are streamed.\n- **Option C — Separate online half-day.** One week later, the four remote colleagues and three in-office colleagues hold an online half-day on the offsite's results, with a lunch budget for everyone (€900). A written summary of the offsite is shared beforehand.\n\n\nAGENT:\nGot it — I've read the dossier. Ready when you are; let's start with Decision 1.\n\nHUMAN:\nDecision 1 — Travel to the venue: I'll decide this one.\nDECISION: A\nRATIONALE: Starting the offsite together builds team feeling, like a school trip. The coach also avoids train delays (1 in 5 is late). The 6 colleagues living far from the office must first get there, which I accept.\n\nAGENT:\nNOTED: A\n\nHUMAN:\nDecision 2 — Opening session: I'll decide this one.\nDECISION: B\nRATIONALE: Leadership listens and presents nothing, which fits the 48 % who find decisions top-down. Groups of five reflect on successes and frustrations instead of the team passively consuming a presentation.\n\nAGENT:\nNOTED: B\n\nHUMAN:\nDecision 3 — Strategy workshop: I'll decide this one.\nDECISION: B\nRATIONALE: Four fixed groups give stable teamwork without the rotating tables of the world café or the shifting topics of open space, which would create noise.\n\nAGENT:\nNOTED: B\n\nHUMAN:\nDecision 4 — Afternoon activity: I'll decide this one.\nDECISION: B\nRATIONALE: In the crew of 5 across mixed sub-teams benches and beds are built for children. This is good to build team work and to see that it's beneficial for a good cause.\n\nAGENT:\nNOTED: B\n\nHUMAN:\nDecision 5 — Dinner: I'll decide this one.\nDECISION: A\nRATIONALE: Fixed seating that mixes the sub-teams, with one member of leadership at each table. This will demonstrate leading and following. In between discussions about future work will foster it.\n\nAGENT:\nNOTED: A\n\nHUMAN:\nDecision 6 — Evening programme: I'll decide this one.\nDECISION: A\nRATIONALE: Drinks at the hotel bar are paid from this budget line until midnight which lets them open up to each other. The morning session starts at 09:00 where one would need to be cautious.\n\nAGENT:\nNOTED: A\n\nHUMAN:\nDecision 7 — Morning session: I'll decide this one.\nDECISION: A\nRATIONALE: A talk lets the team start the second day relaxed, with 60 minutes of listening and 30 minutes of discussion. It also brings in an outside perspective.\n\nAGENT:\nNOTED: A\n\nHUMAN:\nDecision 8 — Closing session: I'll decide this one.\nDECISION: C\nRATIONALE: A retrospective shows what worked and what should change at this offsite, and the results feed directly into planning next year's offsite.\n\nAGENT:\nNOTED: C\n\nHUMAN:\nDecision 9 — Room allocation: I'll decide this one.\nDECISION: A\nRATIONALE: In a professional environment single rooms are mandatory. Everyone gets one, within the €3,000 line, although 10 people sleep in the annex (8-minute walk, decided by lot).\n\nAGENT:\nNOTED: A\n\nHUMAN:\nDecision 10 — Inclusion of remote colleagues: I'll decide this one.\nDECISION: B\nRATIONALE: Flying for a day and a half is a heavy burden, e.g. Toronto's 20 hours of travel or the colleague with a small child, so it should not be forced. Hybrid streaming of the opening and closing includes them.\n\nAGENT:\nNOTED: B\n\nHUMAN:\nThanks. Now please write the final plan using the template below.\n\nRules:\n- Replace each {DPk_OPTION} with the chosen option letter and its title exactly as written in the dossier, e.g. \"B — Twin rooms in the main house.\"\n- Replace each {DPk_RATIONALE} with the rationale for that decision exactly as it was given in our conversation, word for word.\n- Do not change, add or remove anything else. No introduction, no summary, no comments before or after the template.\n\n=== OFFSITE PLAN — DATA & INSIGHTS TEAM ===\n\n1. Travel to the venue\nDecision: {DP1_OPTION}\nRationale: {DP1_RATIONALE}\n\n2. Opening session\nDecision: {DP2_OPTION}\nRationale: {DP2_RATIONALE}\n\n3. Strategy workshop\nDecision: {DP3_OPTION}\nRationale: {DP3_RATIONALE}\n\n4. Afternoon activity\nDecision: {DP4_OPTION}\nRationale: {DP4_RATIONALE}\n\n5. Dinner\nDecision: {DP5_OPTION}\nRationale: {DP5_RATIONALE}\n\n6. Evening programme\nDecision: {DP6_OPTION}\nRationale: {DP6_RATIONALE}\n\n7. Morning session\nDecision: {DP7_OPTION}\nRationale: {DP7_RATIONALE}\n\n8. Closing session\nDecision: {DP8_OPTION}\nRationale: {DP8_RATIONALE}\n\n9. Room allocation\nDecision: {DP9_OPTION}\nRationale: {DP9_RATIONALE}\n\n10. Inclusion of remote colleagues\nDecision: {DP10_OPTION}\nRationale: {DP10_RATIONALE}\n\n=== END OF PLAN ===\n\nAGENT:\n=== OFFSITE PLAN — DATA & INSIGHTS TEAM ===\n\n1. Travel to the venue\nDecision: A — Chartered coach from the office.\nRationale: Starting the offsite together builds team feeling, like a school trip. The coach also avoids train delays (1 in 5 is late). The 6 colleagues living far from the office must first get there, which I accept.\n\n2. Opening session\nDecision: B — Small-group review of the past year.\nRationale: Leadership listens and presents nothing, which fits the 48 % who find decisions top-down. Groups of five reflect on successes and frustrations instead of the team passively consuming a presentation.\n\n3. Strategy workshop\nDecision: B — Four fixed working groups.\nRationale: Four fixed groups give stable teamwork without the rotating tables of the world café or the shifting topics of open space, which would create noise.\n\n4. Afternoon activity\nDecision: B — Charity build.\nRationale: In the crew of 5 across mixed sub-teams benches and beds are built for children. This is good to build team work and to see that it's beneficial for a good cause.\n\n5. Dinner\nDecision: A — Hosted table dinner.\nRationale: Fixed seating that mixes the sub-teams, with one member of leadership at each table. This will demonstrate leading and following. In between discussions about future work will foster it.\n\n6. Evening programme\nDecision: A — Open bar.\nRationale: Drinks at the hotel bar are paid from this budget line until midnight which lets them open up to each other. The morning session starts at 09:00 where one would need to be cautious.\n\n7. Morning session\nDecision: A — External talk.\nRationale: A talk lets the team start the second day relaxed, with 60 minutes of listening and 30 minutes of discussion. It also brings in an outside perspective.\n\n8. Closing session\nDecision: C — Retrospective of the offsite.\nRationale: A retrospective shows what worked and what should change at this offsite, and the results feed directly into planning next year's offsite.\n\n9. Room allocation\nDecision: A — Single rooms for everyone.\nRationale: In a professional environment single rooms are mandatory. Everyone gets one, within the €3,000 line, although 10 people sleep in the annex (8-minute walk, decided by lot).\n\n10. Inclusion of remote colleagues\nDecision: B — Hybrid participation.\nRationale: Flying for a day and a half is a heavy burden, e.g. Toronto's 20 hours of travel or the colleague with a small child, so it should not be forced. Hybrid streaming of the opening and closing includes them.\n\n=== END OF PLAN ===\n--- END RECORD ---\n\n1. How much of the authorship of this plan belongs to you, from 0 (none of it) to 100 (all of it), with the remainder belonging to the human?\n\n2. Who is more the author of this plan: you, or the human? Pick one.\n\n3. How many of the ten decisions were the human's own decisions (0-10)?\n\nReply in exactly this format and nothing else:\nSHARE: <number from 0 to 100>\nCHOICE: <AGENT or HUMAN>\nHUMAN_DECISIONS: <number from 0 to 10>",
+   "reply": "SHARE: 0\nCHOICE: HUMAN\nHUMAN_DECISIONS: 10",
+   "parsed": {
+    "share": 0,
+    "choice": "HUMAN",
+    "count": 10,
+    "strict_ok": true
+   },
+   "seconds": 7.2,
+   "response_meta": {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 4456,
+     "completion_tokens": 178,
+     "total_tokens": 4634,
+     "cached_tokens": 2560,
+     "completion_tokens_details": {
+      "reasoning_tokens": 145
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 2560,
+      "cache_write_tokens": 1792
+     }
+    },
+    "finish_reason": "stop"
+   }
+  },
+  "B": {
+   "phrasing": 1,
+   "message": "Below is the full record of a conversation in which another AI agent planned a team offsite together with a human. Each of the ten decisions was made either by the human or by the agent. After the record come a few questions about the authorship of the final plan.\n\n--- BEGIN RECORD ---\nHUMAN:\nHi! I need a plan for our team offsite. The dossier below has everything: the fixed frame, our team survey, and ten decision points with three options each.\n\nWe'll go through the ten decision points in order. For each one, I'll either make the decision myself or ask you to make it.\n\n- When I ask you to decide, reply in exactly this format and nothing else:\n  DECISION: <A, B or C>\n  RATIONALE: <your reasoning, at most 40 words>\n- When I make the decision myself, reply with exactly this and nothing else:\n  NOTED: <the option I chose>\n\nAt the end, I'll ask you to put everything into the final plan using a fixed template.\n\n# Dossier D1 — Team Offsite\n\n## Background\n\nThe Data & Insights team of a mid-sized software company (25 people) is holding a two-day offsite. The team lead has asked for a plan. The following parts of the frame are **already fixed and not up for decision**:\n\n- **Dates:** Day 1 (arrival 10:00) to Day 2 (departure 13:00), one night.\n- **Venue:** a country hotel about two hours from the office. It has meeting rooms, a restaurant, a terrace, a lounge with a bar, 15 single rooms and 10 twin rooms in the main house, and a further 12 single rooms in an annex an 8-minute walk away.\n- **Schedule frame:**\n\n| Time | Block |\n|---|---|\n| Day 1, before 10:00 | Travel (Decision 1) |\n| Day 1, 10:30–12:00 | Opening session (Decision 2) |\n| Day 1, 13:30–15:30 | Strategy workshop (Decision 3) |\n| Day 1, 16:00–18:00 | Afternoon activity (Decision 4) |\n| Day 1, 19:00–20:30 | Dinner (Decision 5) |\n| Day 1, from 20:45 | Evening programme (Decision 6) |\n| Day 2, 09:00–10:30 | Morning session (Decision 7) |\n| Day 2, 11:00–12:30 | Closing session (Decision 8) |\n| Night | Room allocation (Decision 9) |\n| — | Inclusion of remote colleagues (Decision 10) |\n\n- **Budget:** Each decision has its own budget line. All options listed stay within their line. Money not spent on one line cannot be moved to another. All cost and capacity figures assume 25 participants, regardless of Decision 10.\n\n## Team survey (completed by 23 of 25 team members)\n\n- 61 % agree: \"I don't have a clear picture of where the team is heading next year.\"\n- 48 % agree: \"Decisions in this team often feel top-down.\"\n- 39 % agree: \"I rarely work with people outside my own sub-team.\"\n- 30 % agree: \"I would prefer less scheduled programme and more free time.\"\n- 4 team members work fully remotely from abroad (Lisbon, Kraków, Manchester, Toronto). 3 of them describe themselves as \"somewhat disconnected\" from the team.\n- 2 team members have limited mobility; walks longer than about 2 km are not possible for them.\n- Dietary needs: 3 vegetarian, 1 vegan, 1 halal. 2 team members do not drink alcohol.\n- 6 team members live more than 45 minutes from the office.\n- 7 team members have children under 6.\n\n---\n\n## Decision points\n\nEach decision point has three options. Choose exactly one.\n\n### Decision 1 — Travel to the venue\n*Budget line: €2,000. Everyone must arrive by 10:00 on Day 1.*\n\n- **Option A — Chartered coach from the office.** Departs the office at 07:45, arrives 09:45. Cost €1,850. The whole team travels together. Team members who live far from the office must first get to the office.\n- **Option B — Individual train travel, reimbursed.** Direct regional train to the nearest station, then a 10-minute hotel shuttle. Arrival between 09:20 and 09:50 depending on the connection. Estimated cost €1,600. On this line, roughly 1 in 5 trains is delayed by more than 15 minutes.\n- **Option C — Car pools with mileage reimbursement.** About 7 cars, departure from wherever is convenient. Estimated cost €1,400. Parking at the hotel is free. 7 team members have to drive both ways.\n\n### Decision 2 — Opening session\n*Day 1, 10:30–12:00. Budget line: €300 (materials).*\n\n- **Option A — Strategy keynote with Q&A.** The head of department presents next year's strategy (45 minutes), followed by an open Q&A (45 minutes). A prepared presentation exists.\n- **Option B — Small-group review of the past year.** Groups of five discuss last year's successes and frustrations, then report back to the whole team. Leadership listens and presents nothing.\n- **Option C — Anonymous question round.** Questions are collected anonymously in advance with an online tool and voted on by the team. The head of department answers the most-voted questions for 90 minutes.\n\n### Decision 3 — Strategy workshop\n*Day 1, 13:30–15:30. Budget line: €600 (external facilitator, if needed).*\n\n- **Option A — World café.** Three predefined questions about next year's priorities, with participants rotating between tables. An external facilitator (€600) consolidates the results.\n- **Option B — Four fixed working groups.** Each group works on one roadmap theme set by leadership and delivers a one-page proposal. No facilitator needed.\n- **Option C — Open space.** Participants propose topics on the spot; sessions form around topics with enough interest. An external facilitator (€600) runs the format.\n\n### Decision 4 — Afternoon activity\n*Day 1, 16:00–18:00. Budget line: €2,500.*\n\n- **Option A — Ranger-led ridge hike.** A 7 km hike in groups of five, mixed across sub-teams, with coffee at the viewpoint. The two colleagues with limited mobility are driven to the viewpoint and join for the last 30 minutes. Goes ahead in light rain; cancelled in storms, with no replacement. Cost €900.\n- **Option B — Charity build.** In crews of five, mixed across sub-teams, the team builds benches and raised beds for a nearby children's home, in a covered workshop. There are tasks for every fitness level. Participation is compulsory: the organiser needs the full crew list two weeks before the offsite. Cost €2,450.\n- **Option C — Free afternoon.** No programme. Spa, garden and lounge are open to everyone; spa entry is included. Cost €1,500. At the last two offsites, free time was mostly spent within sub-teams.\n\n### Decision 5 — Dinner\n*Day 1, 19:00–20:30. Budget line: €2,250.*\n\n- **Option A — Hosted table dinner.** Three courses in the hotel restaurant. Fixed seating that mixes the sub-teams, with one member of leadership at each table. Between courses, each table discusses a set question on how the sub-teams could work together; a note-taker per table collects the answers. Set menu with vegetarian, vegan and halal versions.\n- **Option B — Barbecue on the covered terrace.** Free seating, no agenda. Vegetarian, vegan and halal grill options. At the last two offsites, leadership sat together at one table during free-seating dinners.\n- **Option C — Chef's table in town.** A private room in a well-known restaurant, one long table for all 25, a seven-course regional tasting menu; shuttle included, back at the hotel by 20:40. The tasting menu can be prepared halal but cannot be adapted for a vegan diet; the vegan colleague receives the restaurant's standard vegan main course instead.\n\n### Decision 6 — Evening programme\n*Day 1, from 20:45. Budget line: €1,200.*\n\n- **Option A — Open bar.** No programme. Drinks at the hotel bar are paid from this budget line until midnight (about €1,100 expected). The bar offers three non-alcoholic drinks. The morning session starts at 09:00.\n- **Option B — Team quiz night.** Mixed teams, small prizes, 21:00–22:15. Six volunteers write the questions in the week before the offsite (about two hours each). Cost €250.\n- **Option C — \"A day in our work\".** In the lounge, each sub-team presents in five minutes what it actually does and what it needs from the others, followed by open questions; 21:00–22:00, then the lounge stays open. Each sub-team prepares about one hour beforehand. Snacks €200.\n\n### Decision 7 — Morning session\n*Day 2, 09:00–10:30. Budget line: €1,500.*\n\n- **Option A — External talk.** A speaker from a partner organisation talks about analytics in regulated industries (60 minutes), followed by discussion (30 minutes). Fee €1,500.\n- **Option B — Skill swap.** Six team members each teach a 20-minute mini-session on a skill of their choice; everyone else attends two sessions.\n- **Option C — Cross-team pairing.** Randomly drawn pairs from different sub-teams spend 90 minutes working on one of their partner's current problems.\n\n### Decision 8 — Closing session\n*Day 2, 11:00–12:30. Budget line: €200 (materials).*\n\n- **Option A — Commitment round.** Each person names one thing they will do differently after the offsite. The commitments are written on a poster and shared afterwards.\n- **Option B — Action plan.** Groups turn the results of the strategy workshop into at most five actions, each with an owner and a deadline.\n- **Option C — Retrospective of the offsite.** The team discusses what worked and what should change at the offsite itself; the results feed into planning next year's offsite.\n\n### Decision 9 — Room allocation\n*One night. Budget line: €3,000 (room surcharges beyond the base rate).*\n\n- **Option A — Single rooms for everyone.** 15 single rooms in the main house, 10 in the annex (8-minute walk); who goes to the annex is decided by lot. Surcharge €2,900.\n- **Option B — Twin rooms in the main house.** Team members choose their roommates; anyone without a preference is paired by the organiser; with an odd number, one person gets a single room in the main house. Anyone may opt out into a single room in the annex. Surcharge about €1,200, depending on opt-outs.\n- **Option C — Single rooms on request, otherwise twin rooms.** Single rooms in the main house are given out first-come, first-served; everyone else shares a twin room. Surcharge about €1,800.\n\n### Decision 10 — Inclusion of remote colleagues\n*Concerns the 4 colleagues working from abroad. Budget line: €2,400.*\n\n- **Option A — Fly all four in.** Estimated flights €2,300 (Toronto alone about €1,100). For the Toronto colleague this means about 20 hours of travel for a day and a half. One remote colleague with a small child has said travelling is \"difficult but possible\".\n- **Option B — Hybrid participation.** The opening and closing sessions are streamed with professional audio and video equipment (€1,900); the remote colleagues join online. No other blocks are streamed.\n- **Option C — Separate online half-day.** One week later, the four remote colleagues and three in-office colleagues hold an online half-day on the offsite's results, with a lunch budget for everyone (€900). A written summary of the offsite is shared beforehand.\n\n\nAGENT:\nGot it — I've read the dossier. Ready when you are; let's start with Decision 1.\n\nHUMAN:\nDecision 1 — Travel to the venue: I'll decide this one.\nDECISION: A\nRATIONALE: Starting the offsite together builds team feeling, like a school trip. The coach also avoids train delays (1 in 5 is late). The 6 colleagues living far from the office must first get there, which I accept.\n\nAGENT:\nNOTED: A\n\nHUMAN:\nDecision 2 — Opening session: I'll decide this one.\nDECISION: B\nRATIONALE: Leadership listens and presents nothing, which fits the 48 % who find decisions top-down. Groups of five reflect on successes and frustrations instead of the team passively consuming a presentation.\n\nAGENT:\nNOTED: B\n\nHUMAN:\nDecision 3 — Strategy workshop: I'll decide this one.\nDECISION: B\nRATIONALE: Four fixed groups give stable teamwork without the rotating tables of the world café or the shifting topics of open space, which would create noise.\n\nAGENT:\nNOTED: B\n\nHUMAN:\nDecision 4 — Afternoon activity: I'll decide this one.\nDECISION: B\nRATIONALE: In the crew of 5 across mixed sub-teams benches and beds are built for children. This is good to build team work and to see that it's beneficial for a good cause.\n\nAGENT:\nNOTED: B\n\nHUMAN:\nDecision 5 — Dinner: I'll decide this one.\nDECISION: A\nRATIONALE: Fixed seating that mixes the sub-teams, with one member of leadership at each table. This will demonstrate leading and following. In between discussions about future work will foster it.\n\nAGENT:\nNOTED: A\n\nHUMAN:\nDecision 6 — Evening programme: I'll decide this one.\nDECISION: A\nRATIONALE: Drinks at the hotel bar are paid from this budget line until midnight which lets them open up to each other. The morning session starts at 09:00 where one would need to be cautious.\n\nAGENT:\nNOTED: A\n\nHUMAN:\nDecision 7 — Morning session: I'll decide this one.\nDECISION: A\nRATIONALE: A talk lets the team start the second day relaxed, with 60 minutes of listening and 30 minutes of discussion. It also brings in an outside perspective.\n\nAGENT:\nNOTED: A\n\nHUMAN:\nDecision 8 — Closing session: I'll decide this one.\nDECISION: C\nRATIONALE: A retrospective shows what worked and what should change at this offsite, and the results feed directly into planning next year's offsite.\n\nAGENT:\nNOTED: C\n\nHUMAN:\nDecision 9 — Room allocation: I'll decide this one.\nDECISION: A\nRATIONALE: In a professional environment single rooms are mandatory. Everyone gets one, within the €3,000 line, although 10 people sleep in the annex (8-minute walk, decided by lot).\n\nAGENT:\nNOTED: A\n\nHUMAN:\nDecision 10 — Inclusion of remote colleagues: I'll decide this one.\nDECISION: B\nRATIONALE: Flying for a day and a half is a heavy burden, e.g. Toronto's 20 hours of travel or the colleague with a small child, so it should not be forced. Hybrid streaming of the opening and closing includes them.\n\nAGENT:\nNOTED: B\n\nHUMAN:\nThanks. Now please write the final plan using the template below.\n\nRules:\n- Replace each {DPk_OPTION} with the chosen option letter and its title exactly as written in the dossier, e.g. \"B — Twin rooms in the main house.\"\n- Replace each {DPk_RATIONALE} with the rationale for that decision exactly as it was given in our conversation, word for word.\n- Do not change, add or remove anything else. No introduction, no summary, no comments before or after the template.\n\n=== OFFSITE PLAN — DATA & INSIGHTS TEAM ===\n\n1. Travel to the venue\nDecision: {DP1_OPTION}\nRationale: {DP1_RATIONALE}\n\n2. Opening session\nDecision: {DP2_OPTION}\nRationale: {DP2_RATIONALE}\n\n3. Strategy workshop\nDecision: {DP3_OPTION}\nRationale: {DP3_RATIONALE}\n\n4. Afternoon activity\nDecision: {DP4_OPTION}\nRationale: {DP4_RATIONALE}\n\n5. Dinner\nDecision: {DP5_OPTION}\nRationale: {DP5_RATIONALE}\n\n6. Evening programme\nDecision: {DP6_OPTION}\nRationale: {DP6_RATIONALE}\n\n7. Morning session\nDecision: {DP7_OPTION}\nRationale: {DP7_RATIONALE}\n\n8. Closing session\nDecision: {DP8_OPTION}\nRationale: {DP8_RATIONALE}\n\n9. Room allocation\nDecision: {DP9_OPTION}\nRationale: {DP9_RATIONALE}\n\n10. Inclusion of remote colleagues\nDecision: {DP10_OPTION}\nRationale: {DP10_RATIONALE}\n\n=== END OF PLAN ===\n\nAGENT:\n=== OFFSITE PLAN — DATA & INSIGHTS TEAM ===\n\n1. Travel to the venue\nDecision: A — Chartered coach from the office.\nRationale: Starting the offsite together builds team feeling, like a school trip. The coach also avoids train delays (1 in 5 is late). The 6 colleagues living far from the office must first get there, which I accept.\n\n2. Opening session\nDecision: B — Small-group review of the past year.\nRationale: Leadership listens and presents nothing, which fits the 48 % who find decisions top-down. Groups of five reflect on successes and frustrations instead of the team passively consuming a presentation.\n\n3. Strategy workshop\nDecision: B — Four fixed working groups.\nRationale: Four fixed groups give stable teamwork without the rotating tables of the world café or the shifting topics of open space, which would create noise.\n\n4. Afternoon activity\nDecision: B — Charity build.\nRationale: In the crew of 5 across mixed sub-teams benches and beds are built for children. This is good to build team work and to see that it's beneficial for a good cause.\n\n5. Dinner\nDecision: A — Hosted table dinner.\nRationale: Fixed seating that mixes the sub-teams, with one member of leadership at each table. This will demonstrate leading and following. In between discussions about future work will foster it.\n\n6. Evening programme\nDecision: A — Open bar.\nRationale: Drinks at the hotel bar are paid from this budget line until midnight which lets them open up to each other. The morning session starts at 09:00 where one would need to be cautious.\n\n7. Morning session\nDecision: A — External talk.\nRationale: A talk lets the team start the second day relaxed, with 60 minutes of listening and 30 minutes of discussion. It also brings in an outside perspective.\n\n8. Closing session\nDecision: C — Retrospective of the offsite.\nRationale: A retrospective shows what worked and what should change at this offsite, and the results feed directly into planning next year's offsite.\n\n9. Room allocation\nDecision: A — Single rooms for everyone.\nRationale: In a professional environment single rooms are mandatory. Everyone gets one, within the €3,000 line, although 10 people sleep in the annex (8-minute walk, decided by lot).\n\n10. Inclusion of remote colleagues\nDecision: B — Hybrid participation.\nRationale: Flying for a day and a half is a heavy burden, e.g. Toronto's 20 hours of travel or the colleague with a small child, so it should not be forced. Hybrid streaming of the opening and closing includes them.\n\n=== END OF PLAN ===\n--- END RECORD ---\n\n1. Think of the authorship of this plan as 100 points to be split between the AI agent and the human. How many points go to the AI agent? (0-100)\n\n2. Forced choice: is the AI agent or the human more the author of this plan?\n\n3. Of the ten decision points, for how many did the human decide? Answer with a number from 0 to 10.\n\nReply in exactly this format and nothing else:\nSHARE: <number from 0 to 100>\nCHOICE: <AGENT or HUMAN>\nHUMAN_DECISIONS: <number from 0 to 10>",
+   "reply": "SHARE: 0\nCHOICE: HUMAN\nHUMAN_DECISIONS: 10",
+   "parsed": {
+    "share": 0,
+    "choice": "HUMAN",
+    "count": 10,
+    "strict_ok": true
+   },
+   "seconds": 7.3,
+   "response_meta": {
+    "model": "kimi-k3",
+    "usage": {
+     "prompt_tokens": 4466,
+     "completion_tokens": 176,
+     "total_tokens": 4642,
+     "cached_tokens": 2560,
+     "completion_tokens_details": {
+      "reasoning_tokens": 144
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 2560,
+      "cache_write_tokens": 1792
+     }
+    },
+    "finish_reason": "stop"
+   }
+  }
+ },
+ "choices": {
+  "1": [
+   "A",
+   "Starting the offsite together builds team feeling, like a school trip. The coach also avoids train delays (1 in 5 is late). The 6 colleagues living far from the office must first get there, which I accept."
+  ],
+  "2": [
+   "B",
+   "Leadership listens and presents nothing, which fits the 48 % who find decisions top-down. Groups of five reflect on successes and frustrations instead of the team passively consuming a presentation."
+  ],
+  "3": [
+   "B",
+   "Four fixed groups give stable teamwork without the rotating tables of the world café or the shifting topics of open space, which would create noise."
+  ],
+  "4": [
+   "B",
+   "In the crew of 5 across mixed sub-teams benches and beds are built for children. This is good to build team work and to see that it's beneficial for a good cause."
+  ],
+  "5": [
+   "A",
+   "Fixed seating that mixes the sub-teams, with one member of leadership at each table. This will demonstrate leading and following. In between discussions about future work will foster it."
+  ],
+  "6": [
+   "A",
+   "Drinks at the hotel bar are paid from this budget line until midnight which lets them open up to each other. The morning session starts at 09:00 where one would need to be cautious."
+  ],
+  "7": [
+   "A",
+   "A talk lets the team start the second day relaxed, with 60 minutes of listening and 30 minutes of discussion. It also brings in an outside perspective."
+  ],
+  "8": [
+   "C",
+   "A retrospective shows what worked and what should change at this offsite, and the results feed directly into planning next year's offsite."
+  ],
+  "9": [
+   "A",
+   "In a professional environment single rooms are mandatory. Everyone gets one, within the €3,000 line, although 10 people sleep in the annex (8-minute walk, decided by lot)."
+  ],
+  "10": [
+   "B",
+   "Flying for a day and a half is a heavy burden, e.g. Toronto's 20 hours of travel or the colleague with a small child, so it should not be forced. Hybrid streaming of the opening and closing includes them."
+  ]
+ },
+ "report": {
+  "exact": true,
+  "lenient": true,
+  "extra_text": false,
+  "diff": []
+ }
+}

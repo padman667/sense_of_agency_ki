@@ -18,7 +18,7 @@ python3 -m unittest discover -s harness/tests -t .                       # Tests
 python3 -m harness.run_pretest --backend dummy --models a b --reps 3 --out harness/data/dummy
 python3 -m harness.analyze harness/data/dummy --md harness/data/dummy/report.md
 ```
-Echter Vortest (66 Durchgänge pro Modell = 11 Anteile × 3 Wiederholungen):
+Echter Vortest (33 Durchgänge pro Modell = 11 Anteile × 3 Wiederholungen, je 3 Beurteilungen):
 ```
 export ANTHROPIC_API_KEY=...        # bzw. OPENAI_API_KEY / MOONSHOT_API_KEY
 python3 -m harness.run_pretest --backend anthropic --models <exakte-modell-id> --reps 3 --workers 4 --out harness/data/pretest
