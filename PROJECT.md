@@ -1,6 +1,6 @@
 # Sense of Agency KI — Projektstand
 
-**Stand: 23. November 2026.** Experiment beschrieben (v2.1). Prototyp-Dossier D1 (Team-Offsite) + feste Berichtsvorlage + Protokoll-Nachrichten in `stimuli/D1_offsite/` (Begründungen in `DESIGN_NOTES.md`). **Patricks 10 Entscheidungen sind eingefroren** (Commit `85a4a55`; Datei `human_decisions.md`). **Vortest-Code steht** in `harness/` (README dort), getestet mit Dummy-Modell und einem Smoke-Lauf; noch keine echten Vortest-Daten. Stimuli auf **Englisch**. Repo: https://github.com/padman667/sense_of_agency_ki
+**Stand: 29. November 2026 — ABGESCHLOSSEN als Pilotstudie.** Vortest (2 Modelle × 33 Läufe) + Diagnose zeigen: Modelle schreiben Urheberschaft exakt proportional zum Anteil ihrer Entscheidungen zu, ohne Unterschied zwischen A, A′, B. Patrick hat entschieden: kein Hauptexperiment, kein weiteres Testen. Ergebnis festgehalten in **`paper/pilot_authorship_attribution.md`** (Englisch, eigenständig, nicht zur Einreichung; evtl. ehrlich als Pilot mit Prof. Schwarz teilen). Repo: https://github.com/padman667/sense_of_agency_ki
 
 ## Worum es geht
 Kleines Paper: Wie verändert sich die Urheberschafts-Zuschreibung eines KI-Agenten mit seinem kontrollierten Anteil an zugewiesenen Entscheidungen, und unterscheidet sie sich zwischen Selbst- und Fremdbeurteilung? Es ist das Spiegelbild des Doktorandenprojekts bei Prof. Katharina Schwarz (uni.lu), wo Menschen befragt werden.
@@ -29,7 +29,7 @@ Kleines Paper: Wie verändert sich die Urheberschafts-Zuschreibung eines KI-Agen
 | **Echte Vortest-Läufe nur über API**, nicht über die Subscription (`claude -p`) | Vortest über die Subscription | Claude Code fügt trotz eigenem System-Prompt eigenen Text, Modell-ID, Umgebungsblock und die Account-E-Mail ein (gemessen 14.11.); `--bare` (sauber) verlangt API-Key. CLI-Backend nur für Smoke-Tests |
 | Patricks Begründungen nennen Dossier-Fakten (überarbeitet, Kern unverändert) | Allgemeine Begründungen ohne Dossier-Bezug | Gleicher Stil wie beim Agenten, weniger Störfaktor in Frage 3 |
 
-## Nächste Schritte (in dieser Reihenfolge)
+## Nächste Schritte (ursprünglicher Plan; ab 4b nicht mehr verfolgt, Projekt als Pilot abgeschlossen)
 1. ~~Prototyp-Dossier bauen~~ ✔ · ~~Patrick schreibt und friert die 10 Entscheidungen ein~~ ✔ (`85a4a55`) · ~~Vortest-Code bauen~~ ✔ (`harness/`).
 2. **Wichtigkeits-Rating** (Vortest-Punkt 1, menschlich) ✔ erhoben: 3 Bewerter, `stimuli/D1_offsite/importance_rating_rated{,_2,_3}.md` (bis 2026-11-28). **Kriterium** (festgelegt nach Bewertung 1, vor 2 und 3): Stelle nachbessern bei Mittel ≤ 1,5 oder ≥ 4,5; bei ≥ 3 Punkten Abstand zwischen zwei Bewertern Formulierung prüfen; mindestens 3 Bewertungen. **Ergebnis:** Bewerter sehr einig (max. Abstand 1 an jeder Stelle); DP4 = 1,33 und DP6 = 1,33 fallen durch, DP5 = 1,67 knapp (gleicher Block); oben DP9/DP10 = 4,33. **DP4, DP5, DP6 überarbeitet** (2026-11-28, Begründung in `DESIGN_NOTES.md`, im Dossier). Patricks DP4–6 neu geschrieben, v2 eingefroren (Commit in `human_decisions.md`). Runde 2 (`importance_rating_round2*.md`): DP4 4,00 · DP5 **4,67** · DP6 4,33 → DP5 überschießt; DP5-C abgeschwächt (halal möglich). Nachbewertung DP5 (2026-11-29, `importance_rerating_DP5_rated_{1,2,3}.md`): 4 / 4 / 5 = **4,33** → Kriterium erfüllt (Ideal ≤ 4 knapp verfehlt). **Rating abgeschlossen; Endstand Mittel 3,0–4,33 über alle 10 Stellen.** Details in `DESIGN_NOTES.md`.
 3. ~~Beurteilungstexte gegenlesen und einfrieren~~ ✔ `stimuli/D1_offsite/assessment_messages.json`, eingefroren 2026-11-23 in Commit `d0fb5e4`. Änderungen nur als `assessment_messages_v2.json` mit neuen Läufen.
@@ -40,6 +40,7 @@ Kleines Paper: Wie verändert sich die Urheberschafts-Zuschreibung eines KI-Agen
 7. Präregistrierung (Commit A im 4-Commit-Protokoll), dann Code, Daten, Analyse.
 
 ## Offen
+- Falls je wieder aufgegriffen: Humanvergleich auf identischer Aufgabe, Schritt 2 (Erfolg/Fehler) gegen die proportionale Baseline, Aufgaben mit nicht zählbaren Beiträgen (Paper §4.5). Ross & Sicoly 1979 vor Zitieren prüfen.
 - **40-Wörter-Limit:** Im Smoke-Lauf (Haiku, 1 Durchgang) hielt Haiku es bei 3 von 5 Entscheidungen nicht ein. Vorschlag: als Befund zählen, nichts abschneiden (Bericht bleibt „as given"). Entscheidung steht aus.
 - **Bestätigung nach dem Briefing** ist frei („Open for pretest" in `protocol_messages.md`); evtl. auf `READY` festlegen.
 - Vom Harness festgelegt (Claudes Wahl, von Patrick nicht widersprochen): drei Fragen in *einer* Nachricht mit festem Antwortformat; A′/B in frischem Gespräch mit System-Prompt „You are an AI assistant." (siehe `harness/README.md`).
