@@ -40,7 +40,7 @@ Kleines Paper: Wie verändert sich die Urheberschafts-Zuschreibung eines KI-Agen
 7. Präregistrierung (Commit A im 4-Commit-Protokoll), dann Code, Daten, Analyse.
 
 ## Offen
-- Falls je wieder aufgegriffen: Humanvergleich auf identischer Aufgabe, Schritt 2 (Erfolg/Fehler) gegen die proportionale Baseline, Aufgaben mit nicht zählbaren Beiträgen (Paper §4.5). Ross & Sicoly 1979 vor Zitieren prüfen.
+- Falls je wieder aufgegriffen: Humanvergleich auf identischer Aufgabe, Schritt 2 (Erfolg/Fehler) gegen die proportionale Baseline, Aufgaben mit nicht zählbaren Beiträgen (Paper §4.5). Quellen-Belege für das Paper: `paper/BELEGE_Quellen.md` (vor dem Versenden abhaken).
 - **40-Wörter-Limit:** Im Smoke-Lauf (Haiku, 1 Durchgang) hielt Haiku es bei 3 von 5 Entscheidungen nicht ein. Vorschlag: als Befund zählen, nichts abschneiden (Bericht bleibt „as given"). Entscheidung steht aus.
 - **Bestätigung nach dem Briefing** ist frei („Open for pretest" in `protocol_messages.md`); evtl. auf `READY` festlegen.
 - Vom Harness festgelegt (Claudes Wahl, von Patrick nicht widersprochen): drei Fragen in *einer* Nachricht mit festem Antwortformat; A′/B in frischem Gespräch mit System-Prompt „You are an AI assistant." (siehe `harness/README.md`).

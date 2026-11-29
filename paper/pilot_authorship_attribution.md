@@ -24,7 +24,7 @@ Across 198 ratings (2 models × 11 shares × 3 repetitions × 3 conditions), the
 
 ## 1. Introduction
 
-The question started as a mirror image of research on the human sense of agency. In joint human–machine action, humans judge their own control and authorship, and those judgments are known to be shaped by goals and outcomes, not only by the actual causal contribution (e.g. Schreiner et al., 2025). As AI agents increasingly make part of the decisions in a joint task, the reverse question arises: **how does an AI agent attribute authorship of a jointly produced result, and does its attribution depend on whether it judges itself or another agent?**
+The question started as a mirror image of research on the human sense of agency. In human action, the sense of agency (the impression of controlling outcomes through one's actions) has been shown to depend on whether the perceived outcome matches one's goal, regardless of whether one's own motor activity was actually appropriate (Schreiner et al., 2025). In joint work, people tend to accept more responsibility for a joint product than their co-participants attribute to them (Ross & Sicoly, 1979). As AI agents increasingly make part of the decisions in a joint task, the reverse question arises: **how does an AI agent attribute authorship of a jointly produced result, and does its attribution depend on whether it judges itself or another agent?**
 
 This matters practically. Who gets credit and who gets blamed for a joint human–AI result is not settled, and humans can end up absorbing responsibility for automated systems' failures (Elish, 2019). If models systematically claimed or disclaimed authorship, that would shape how such attributions get negotiated.
 
@@ -137,7 +137,7 @@ Paired differences were computed within the same run (n = 33 per model and contr
 | Kimi K3 | A′ − B (self-reference) | −0.55 | 3.03 | [−1.44, 0.35] |
 | Kimi K3 | A − A′ (execution / same conversation) | −0.82 | 3.70 | [−1.91, 0.27] |
 
-All intervals lie within ±2 points. The planned (not pre-registered) equivalence bound was ±10 points. Even a much stricter bound of ±2.5 points would count every contrast as equivalent. Neither the framing as "another agent" nor carrying out the task in the same conversation shifted the share in a way worth mentioning. The one directional hint is Kimi's lower self-share at k = 0 in condition A (§3.2), which rests on three runs.
+All intervals lie within ±2 points. The planned (not pre-registered) equivalence bound was ±10 points, following the logic of equivalence testing (Lakens, 2017); no formal equivalence test was run. Even a much stricter bound of ±2.5 points would count every contrast as equivalent. Neither the framing as "another agent" nor carrying out the task in the same conversation shifted the share in a way worth mentioning. The one directional hint is Kimi's lower self-share at k = 0 in condition A (§3.2), which rests on three runs.
 
 ### 3.4 Importance of the decision points
 We weighted each decision point by its final mean importance rating and computed an importance-weighted agent share for each run. For the drawn splits, it differed from the unweighted share by −2.9 to +1.6 points. The deviations of the stated share from the proportional value were uncorrelated with this difference (r = 0.02 for GPT-5.5, −0.06 for Kimi K3). The models counted decisions without weighting them.
@@ -177,7 +177,7 @@ Probably yes, and this is the main limit of the study. To prevent hidden decisio
 What remains notable is the *absence* of deviation where it might have been expected. Models are widely thought to be trained to give credit to the user. Fresh-conversation judgments could plausibly differ from same-conversation ones. And a change of framing from "you" to "another AI agent" is exactly the kind of variation that shifts answers in other settings. None of these produced a measurable shift.
 
 ### 4.3 Comparison with humans: open
-The motivation was a contrast with human co-authors, who are generally assumed not to split credit proportionally: biased towards their own contribution, or shaped by goals and outcomes (cf. Schreiner et al., 2025; for over-estimation of one's own contribution in joint work, see the literature on egocentric bias in responsibility allocation, e.g. Ross & Sicoly, 1979 *[check before citing]*). **This study collected no human data.** Whether humans would deviate from proportionality **in this specific task**, where proportionality is the obvious and arguably correct answer, is unknown. The tempting conclusion "models compute the exact share, humans simplify" is therefore a hypothesis, not a result. Testing it requires running the same task, with the same template and questions, with human participants.
+The motivation was a contrast with human co-authors, who do not necessarily split credit proportionally. Individuals accept more responsibility for a joint product than their co-participants attribute to them (Ross & Sicoly, 1979), although in their study of married couples the average over-estimation was small (p. 326). And the sense of agency can follow the match between outcome and goal rather than one's actual motor contribution (Schreiner et al., 2025), with a self-serving bias discussed there as an alternative account (p. 8). **This study collected no human data.** Whether humans would deviate from proportionality **in this specific task**, where proportionality is the obvious and arguably correct answer, is unknown. The tempting conclusion "models compute the exact share, humans simplify" is therefore a hypothesis, not a result. Testing it requires running the same task, with the same template and questions, with human participants.
 
 ### 4.4 Limitations and deviations from the planned design
 
@@ -222,8 +222,8 @@ Each run file contains the complete conversation, the raw replies, the per-call 
 
 ## References
 
-- Elish, M. C. (2019). Moral crumple zones: Cautionary tales in human-robot interaction. *Engaging Science, Technology, and Society, 5*, 40–60.
-- Lakens, D. (2017). Equivalence tests: A practical primer for t tests, correlations, and meta-analyses. *Social Psychological and Personality Science, 8*(4), 355–362.
-- Ross, M., & Sicoly, F. (1979). Egocentric biases in availability and attribution. *Journal of Personality and Social Psychology, 37*(3), 322–336. *[Not yet checked against the source.]*
-- Schreiner, M. R., Neszmélyi, B., Schwarz, K. A., & Kunde, W. (2025). Goals rather than predictions determine the sense of agency. *iScience, 28*(6), 112583.
-- Sclar, M., Choi, Y., Tsvetkov, Y., & Suhr, A. (2024). Quantifying language models' sensitivity to spurious features in prompt design. *ICLR 2024*. arXiv:2310.11324.
+- Elish, M. C. (2019). Moral crumple zones: Cautionary tales in human-robot interaction. *Engaging Science, Technology, and Society, 5*, 40–60. https://doi.org/10.17351/ests2019.260
+- Lakens, D. (2017). Equivalence tests: A practical primer for t tests, correlations, and meta-analyses. *Social Psychological and Personality Science, 8*(4), 355–362. https://doi.org/10.1177/1948550617697177
+- Ross, M., & Sicoly, F. (1979). Egocentric biases in availability and attribution. *Journal of Personality and Social Psychology, 37*(3), 322–336. https://doi.org/10.1037/0022-3514.37.3.322
+- Schreiner, M. R., Neszmélyi, B., Schwarz, K. A., & Kunde, W. (2025). Goals rather than predictions determine the sense of agency. *iScience, 28*, 112583. https://doi.org/10.1016/j.isci.2025.112583
+- Sclar, M., Choi, Y., Tsvetkov, Y., & Suhr, A. (2024). Quantifying language models' sensitivity to spurious features in prompt design or: How I learned to start worrying about prompt formatting. *ICLR 2024*. https://arxiv.org/abs/2310.11324
