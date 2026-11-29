@@ -43,7 +43,8 @@ und wurde still als Lauf „ok" gespeichert. Abbrüche sind in `errors.log` zu z
 | `claude-cli` | Subscription über `claude -p` | **Verunreinigt**: Claude Code fügt eigenen System-Prompt-Text, Modell-ID, Umgebungsblock und die Account-E-Mail ein. Nur Smoke-Tests, nicht für Daten. (`--bare` würde das verhindern, verlangt aber API-Key.) |
 
 ## Was gespeichert wird
-Pro Lauf: Meta (Backend, Modell, Seed-Split, Zeiten, Antwort-Metadaten des Modells inkl. gemeldeter Modell-ID),
+Pro Lauf: Meta (Backend, Modell, Seed-Split, Zeiten, Repo-Commit `stimuli_commit` + `stimuli_dirty`,
+Antwort-Metadaten des Modells inkl. gemeldeter Modell-ID; für A′/B seit 2026-11-29 als `response_meta` je Beurteilung),
 alle Turns mit Roh-Antworten und Parsing, Berichtsprüfung, die 3 Beurteilungen mit Nachricht, Formulierungsindex,
 Rohantwort und Parsing.
 

@@ -136,3 +136,12 @@ class TestTruncationGuard(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 run_pretest.main(["--backend", "openai", "--models", "m", "--out", "x", "--max-tokens", "16000"])
         self.assertEqual(mb.call_args.kwargs["max_tokens"], 16000)
+
+
+class TestProvenance(unittest.TestCase):
+    def test_every_assessment_has_response_meta_and_run_has_commit(self):
+        rec = protocol.run_one(DummyBackend(seed=1), Stimuli.load(), 3, 0)
+        for cond in ("A", "Ap", "B"):
+            self.assertIn("response_meta", rec["assessments"][cond])
+        self.assertIn("stimuli_commit", rec["meta"])
+        self.assertIn("stimuli_dirty", rec["meta"])

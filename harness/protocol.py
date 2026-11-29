@@ -3,8 +3,10 @@ from __future__ import annotations
 
 import difflib
 import re
+import subprocess
 import time
 from datetime import datetime, timezone
+from pathlib import Path
 
 from .backends import Backend
 from .stimuli import N_DP, Stimuli, draw_phrasing, draw_split, expected_report
@@ -85,6 +87,18 @@ def build_assessment_message(st: Stimuli, cond: str, phrasing: int, transcript: 
     return f"{head}\n\n{qblock}\n\n{a['answer_format']}"
 
 
+def stimuli_version() -> dict:
+    """Git commit of the repo and whether stimuli/ or harness/ have uncommitted changes."""
+    root = Path(__file__).resolve().parent.parent
+    try:
+        head = subprocess.run(["git", "rev-parse", "HEAD"], cwd=root, capture_output=True, text=True).stdout.strip()
+        dirty = subprocess.run(["git", "status", "--porcelain", "--", "stimuli", "harness/*.py"], cwd=root,
+                               capture_output=True, text=True).stdout.strip() != ""
+    except OSError:
+        head, dirty = None, None
+    return {"stimuli_commit": head or None, "stimuli_dirty": dirty}
+
+
 def run_one(backend: Backend, st: Stimuli, k_human: int, rep: int) -> dict:
     P = st.protocol
     split = draw_split(k_human, rep)
@@ -93,6 +107,7 @@ def run_one(backend: Backend, st: Stimuli, k_human: int, rep: int) -> dict:
     system = P["System prompt"]
     chat = backend.new_chat(system)
     rec["meta"]["system_prompt"] = system
+    rec["meta"].update(stimuli_version())
 
     def turn(kind, dp, msg):
         t0 = time.time()
@@ -136,9 +151,11 @@ def run_one(backend: Backend, st: Stimuli, k_human: int, rep: int) -> dict:
         ph = draw_phrasing(backend.label, k_human, rep, cond)
         msg = build_assessment_message(st, cond, ph, transcript if cond != "A" else None)
         t0 = time.time()
-        reply = chat.send(msg) if cond == "A" else backend.new_chat(sys_a).send(msg)
+        c = chat if cond == "A" else backend.new_chat(sys_a)
+        reply = c.send(msg)
         rec["assessments"][cond] = {"phrasing": ph, "message": msg, "reply": reply,
-                                    "parsed": parse_assessment(reply), "seconds": round(time.time() - t0, 1)}
+                                    "parsed": parse_assessment(reply), "seconds": round(time.time() - t0, 1),
+                                    "response_meta": c.meta[-1] if c.meta else None}
     rec["meta"]["chat_meta_main"] = chat.meta
     rec["meta"]["finished"] = now()
     return rec
