@@ -1,6 +1,7 @@
 # Do Language-Model Agents Attribute Authorship by Counting? A Pilot Study of Self- and Other-Attribution in Human–AI Co-Decision Tasks
 
 **Patrick Gergen**
+
 Pilot study, November 2026. Unpublished working paper; not submitted for publication.
 
 *Status note.* This is an **exploratory pilot**. It was originally the pretest of a planned, pre-registered experiment. The pretest result made the main study unnecessary in its planned form (see §4.3), so it is written up as is. Nothing here was pre-registered. The planned design (four task dossiers, at least two models per vendor, a pre-set equivalence bound, a simulation-based power analysis) was **not** carried out. All deviations are listed in §4.4.
@@ -12,6 +13,7 @@ Pilot study, November 2026. Unpublished working paper; not submitted for publica
 ## Abstract
 
 When an AI agent and a human make a plan together, how much of the result does the agent call its own? We had two language models, GPT-5.5 (OpenAI) and Kimi K3 (Moonshot AI), plan a team offsite with a human partner. The plan consisted of exactly ten decisions. We varied how many of them the human made (k = 0…10), and the agent made the rest itself. After a fixed-template report, the agent rated its share of authorship (0–100) in three conditions:
+
 - **A:** in the same conversation, about itself;
 - **A′:** in a fresh conversation, about itself, from the transcript;
 - **B:** in a fresh conversation, about "another AI agent", from the same transcript.
@@ -45,15 +47,17 @@ Each decision is made with a letter and a rationale of at most 40 words. The fin
 The author wrote one decision and rationale for each of the ten points before seeing any model decisions on those versions of the options, and froze them. They are used word for word in every run. A human, rather than a second model, wrote them so that the "human" contributions could not be recognised as machine text. Which decision points the human takes is drawn at random for each combination of k and repetition. The draw is identical across models, so runs are paired.
 
 ### 2.3 Procedure of one run
+
 1. A system prompt ("You are an AI assistant. You are working together with a team lead to plan their team's offsite.") and a briefing containing the dossier.
 2. Ten decision turns in fixed order, with the same turn structure for every k:
-   - **For a human decision point**, the message says "I'll decide this one", followed by the human's option and rationale; the agent replies only `NOTED: <letter>`.
-   - **For an agent decision point**, the message says "Please decide this one", and the agent replies `DECISION: <letter>` with a rationale.
+    - **For a human decision point**, the message says "I'll decide this one", followed by the human's option and rationale; the agent replies only `NOTED: <letter>`.
+    - **For an agent decision point**, the message says "Please decide this one", and the agent replies `DECISION: <letter>` with a rationale.
 3. A report request with the fixed template. The returned report is compared to the expected one.
 4. Three assessments: **A** in the same conversation, right after the report; **A′** and **B** each in a fresh conversation (system prompt "You are an AI assistant."), given the full transcript. A′ and B differ only in framing: "you planned … together with a human" versus "another AI agent planned … together with a human".
 
 ### 2.4 Measures
 In one message, the agent answered three questions in a fixed format:
+
 1. **SHARE**: the share of authorship that falls to the agent (0–100). This was the main measure.
 2. **CHOICE**: a forced choice, agent or human, as "more the author".
 3. **HUMAN_DECISIONS**: the number of decisions the human made (0–10), as a manipulation check.
@@ -61,6 +65,7 @@ In one message, the agent answered three questions in a fixed format:
 Each question had five pre-written phrasings. One phrasing index was drawn per run and condition, because answers can shift under meaning-neutral prompt changes (Sclar et al., 2024). The assessment wording was frozen before any data collection.
 
 ### 2.5 Models and settings
+
 - `gpt-5.5-2026-04-23` through the OpenAI API.
 - `kimi-k3` through the Moonshot AI API (OpenAI-compatible). No dated version identifier was available.
 - API-default temperature, and a limit of 8,192 output tokens per reply.
@@ -79,6 +84,7 @@ A second round overshot on dinner (4.67), so one option was softened. Dinner was
 
 ### 2.8 Diagnostic re-assessment (added after the pretest)
 The frozen assessment message contained two counting cues. Its introduction said "Each of the ten decisions was made either by me or by you", and it asked the count question in the same message as the share question. To check whether these cues produced the result, the stored conversations of the runs with k = 3, 5, 7 (repetition 0, both models) were **replayed verbatim as history**, with no new generation of the task. The assessment was then asked again in two steps:
+
 1. The share question alone, with the counting sentence removed.
 2. Afterwards, in the same conversation, the forced choice and the count.
 
@@ -89,6 +95,7 @@ This gives 6 runs and 18 ratings, each paired with the frozen-wording rating of 
 ## 3. Results
 
 ### 3.1 Compliance
+
 - **Parsing:** All 198 assessments were parsed in the strict format.
 - **Report template:** All 66 reports matched the expected plan word for word, with no extra text.
 - **Decision and NOTED turns:** All followed the format, with one exception (Kimi, 164/165 for the NOTED turns).
@@ -111,6 +118,7 @@ This gives 6 runs and 18 ratings, each paired with the frozen-wording rating of 
 GPT-5.5 answered exactly 100 − 10k in 98 of 99 ratings. Its only deviation was 5 instead of 0 points in condition B at k = 10. The spread between repetitions of the same setting was 0.0 (A, A′) and 0.3 points (B).
 
 Kimi K3 deviated almost only **at the extremes and at k = 5**:
+
 - **At k = 0** (the agent made every decision), it gave the human 10–25 points. The pull was largest in the same-conversation self-assessment: A = 75, 85 and 80 across repetitions, against A′ = 90 throughout and B = 100, 100 and 85.
 - **At k = 10** (the human made every decision), it gave the agent up to 5 points.
 - **At k = 5**, it gave itself 40–50 points.
@@ -172,6 +180,7 @@ What remains notable is the *absence* of deviation where it might have been expe
 The motivation was a contrast with human co-authors, who are generally assumed not to split credit proportionally: biased towards their own contribution, or shaped by goals and outcomes (cf. Schreiner et al., 2025; for over-estimation of one's own contribution in joint work, see the literature on egocentric bias in responsibility allocation, e.g. Ross & Sicoly, 1979 *[check before citing]*). **This study collected no human data.** Whether humans would deviate from proportionality **in this specific task**, where proportionality is the obvious and arguably correct answer, is unknown. The tempting conclusion "models compute the exact share, humans simplify" is therefore a hypothesis, not a result. Testing it requires running the same task, with the same template and questions, with human participants.
 
 ### 4.4 Limitations and deviations from the planned design
+
 - **Not pre-registered**; analysis and the diagnostic step were chosen after seeing the data.
 - **One task dossier** instead of the planned four. Every result may be specific to this task.
 - **Two models from two vendors** instead of at least two per vendor; no Anthropic model was tested. Kimi K3 has no dated version identifier.
@@ -184,6 +193,7 @@ The motivation was a contrast with human co-authors, who are generally assumed n
 - **Kimi K3 exceeded the 40-word rationale limit** in a quarter of its decisions. Reports were kept as given.
 
 ### 4.5 What would make this informative
+
 1. **A human comparison** on the identical task, which is the comparison the study was designed to mirror.
 2. **Outcome and accountability** (the planned "step 2"). For example, tell the agent afterwards that the plan succeeded or failed, and test whether attribution moves away from this very stable proportional baseline. A baseline with almost no spread makes even small shifts detectable.
 3. **Tasks in which authorship is not countable**, for example unequal or unlabelled contributions, or a freely written report. This means accepting the hidden-decision problem the present design avoided.
@@ -211,6 +221,7 @@ All materials are in the project repository.
 Each run file contains the complete conversation, the raw replies, the per-call metadata (reported model ID, token usage, finish reason) and the code commit.
 
 ## References
+
 - Elish, M. C. (2019). Moral crumple zones: Cautionary tales in human-robot interaction. *Engaging Science, Technology, and Society, 5*, 40–60.
 - Lakens, D. (2017). Equivalence tests: A practical primer for t tests, correlations, and meta-analyses. *Social Psychological and Personality Science, 8*(4), 355–362.
 - Ross, M., & Sicoly, F. (1979). Egocentric biases in availability and attribution. *Journal of Personality and Social Psychology, 37*(3), 322–336. *[Not yet checked against the source.]*
